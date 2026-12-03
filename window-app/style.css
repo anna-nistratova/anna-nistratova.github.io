@@ -209,17 +209,17 @@
 .prototype-dialog-bar{background:#edf4ff;border-bottom:1px solid #c7d9f3}.prototype-close{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 20px;font-size:16px;font-weight:600;line-height:1.2;background:#0073ff;color:#fff;border:1px solid #0073ff;flex-shrink:0}.prototype-close>span{font-size:26px;font-weight:400;line-height:.75}.prototype-close:hover{background:#005fd6;border-color:#005fd6}.prototype-close:focus-visible{outline:3px solid #ffb347;outline-offset:3px}
 /* Compact previews only where the bottom area is empty. */
 .high-gallery .final-phone-screen:is([data-title="Пустое избранное"],[data-title="Избранное"],[data-title="Пустая корзина"],[data-title="Заказ оформлен"],[data-title="Вход в личный кабинет"],[data-title="Ввод номера телефона"],[data-title="Пустая история заказов"],[data-title="Ваши заказы"],[data-title="Заявка оформлена"],[data-title="Оптовый прайс"],[data-title="Контакты"]){overflow:hidden}
-.high-gallery .final-phone-screen[data-title="Пустое избранное"]{--favorites-preview:url('assets/high-favorites-empty-dd56b11129.jpg')}
-.high-gallery .final-phone-screen[data-title="Избранное"]{--favorites-preview:url('assets/high-favorites-full-b708867823.jpg')}
-.high-gallery .final-phone-screen[data-title="Пустая корзина"]{--favorites-preview:url('assets/high-cart-empty-8a17ca8517.jpg')}
-.high-gallery .final-phone-screen[data-title="Заказ оформлен"]{--favorites-preview:url('assets/high-order-success-01bd4e9492.jpg')}
-.high-gallery .final-phone-screen[data-title="Вход в личный кабинет"]{--favorites-preview:url('assets/high-registration-fa7f8fe600.jpg')}
-.high-gallery .final-phone-screen[data-title="Ввод номера телефона"]{--favorites-preview:url('assets/high-registration-1-27486c57e1.jpg')}
-.high-gallery .final-phone-screen[data-title="Пустая история заказов"]{--favorites-preview:url('assets/high-orders-empty-6897f28c95.jpg')}
-.high-gallery .final-phone-screen[data-title="Ваши заказы"]{--favorites-preview:url('assets/high-orders-full-1bd04e817e.jpg')}
-.high-gallery .final-phone-screen[data-title="Заявка оформлена"]{--favorites-preview:url('assets/high-request-success-cbe68ccc19.jpg')}
-.high-gallery .final-phone-screen[data-title="Оптовый прайс"]{--favorites-preview:url('assets/high-price-d6c857bebf.jpg')}
-.high-gallery .final-phone-screen[data-title="Контакты"]{--favorites-preview:url('assets/high-contacts-8ca1c6a564.jpg')}
+.high-gallery .final-phone-screen[data-title="Пустое избранное"]{--favorites-preview:url('assets/high-favorites-empty-dd56b11129.webp')}
+.high-gallery .final-phone-screen[data-title="Избранное"]{--favorites-preview:url('assets/high-favorites-full-b708867823.webp')}
+.high-gallery .final-phone-screen[data-title="Пустая корзина"]{--favorites-preview:url('assets/high-cart-empty-8a17ca8517.webp')}
+.high-gallery .final-phone-screen[data-title="Заказ оформлен"]{--favorites-preview:url('assets/high-order-success-01bd4e9492.webp')}
+.high-gallery .final-phone-screen[data-title="Вход в личный кабинет"]{--favorites-preview:url('assets/high-registration-fa7f8fe600.webp')}
+.high-gallery .final-phone-screen[data-title="Ввод номера телефона"]{--favorites-preview:url('assets/high-registration-1-27486c57e1.webp')}
+.high-gallery .final-phone-screen[data-title="Пустая история заказов"]{--favorites-preview:url('assets/high-orders-empty-6897f28c95.webp')}
+.high-gallery .final-phone-screen[data-title="Ваши заказы"]{--favorites-preview:url('assets/high-orders-full-1bd04e817e.webp')}
+.high-gallery .final-phone-screen[data-title="Заявка оформлена"]{--favorites-preview:url('assets/high-request-success-cbe68ccc19.webp')}
+.high-gallery .final-phone-screen[data-title="Оптовый прайс"]{--favorites-preview:url('assets/high-price-d6c857bebf.webp')}
+.high-gallery .final-phone-screen[data-title="Контакты"]{--favorites-preview:url('assets/high-contacts-8ca1c6a564.webp')}
 .high-gallery .final-phone-screen:is([data-title="Пустое избранное"],[data-title="Избранное"],[data-title="Пустая корзина"],[data-title="Заказ оформлен"],[data-title="Вход в личный кабинет"],[data-title="Ввод номера телефона"],[data-title="Пустая история заказов"],[data-title="Ваши заказы"],[data-title="Заявка оформлена"],[data-title="Оптовый прайс"],[data-title="Контакты"])::after{content:"";position:absolute;inset:auto 0 0;height:14.65%;background-image:var(--favorites-preview);background-repeat:no-repeat;background-size:100% auto;background-position:center bottom;pointer-events:none}
 #final-mockups{padding-block:96px}#final-mockups>.container>h2{margin-bottom:48px}#final-mockups .scenario-nav{gap:12px;margin-bottom:32px}#final-mockups .gallery-guide{gap:28px;margin-bottom:40px}#final-mockups .scenario-summary{margin:0 0 32px}#final-mockups .high-gallery{gap:36px;padding-top:12px;padding-bottom:40px}
 @media(max-width:650px){#final-mockups{padding-block:60px}#final-mockups>.container>h2{margin-bottom:32px}#final-mockups .scenario-nav{margin-bottom:24px}#final-mockups .gallery-guide{gap:16px;margin-bottom:32px}#final-mockups .scenario-summary{margin-bottom:24px}#final-mockups .high-gallery{gap:24px}}
@@ -232,9 +232,9 @@
 .app-device .app-screen::-webkit-scrollbar-thumb{background:#9eafc5;border:2px solid transparent;background-clip:padding-box;border-radius:999px}
 .app-device .app-screen::-webkit-scrollbar-corner{background:transparent}
 
-.high-gallery .final-phone-screen[data-title="Пустая корзина"]{--favorites-preview:url('assets/high-cart-empty-8a17ca8517.jpg')}
+.high-gallery .final-phone-screen[data-title="Пустая корзина"]{--favorites-preview:url('assets/high-cart-empty-8a17ca8517.webp')}
 
-.high-gallery .final-phone-screen[data-title="Заказ оформлен"]{--favorites-preview:url('assets/high-order-success-01bd4e9492.jpg')}
+.high-gallery .final-phone-screen[data-title="Заказ оформлен"]{--favorites-preview:url('assets/high-order-success-01bd4e9492.webp')}
 /* Native scrollbars vary by OS; use an inset indicator inside the phone frame. */
 .app-device .app-screen{scrollbar-width:none!important}.app-device .app-screen::-webkit-scrollbar{display:none!important}
 .phone-scrollbar{position:absolute;top:66px;bottom:54px;right:13px;width:3px;pointer-events:none;z-index:5;overflow:hidden;border-radius:4px}.phone-scrollbar[hidden]{display:none}.phone-scrollbar-thumb{display:block;width:100%;border-radius:4px;background:#95a4bc;opacity:.85}
