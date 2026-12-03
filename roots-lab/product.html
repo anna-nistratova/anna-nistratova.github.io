@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Карточка товара — Roots Lab</title>
+
+
+<link rel="stylesheet" href="css/style.css?v=78">
+<link rel="stylesheet" href="css/refinements.css?v=2aab595a40"><link rel="stylesheet" href="../assets/portfolio-navigation.css?v=538b90ac8c"></head>
+<body data-portfolio-palette="roots" id="top" class="product-page">
+<div class="note" role="note"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-9 5-14 15-14 0 10-5 15-14 14zM5 19l8-8"/></svg><span>Демонстрационная версия проекта UI/UX дизайнера Анны Нистратовой · Элементы кликабельны</span></div>
+<header id="hd">
+<nav aria-label="Основное меню">
+  <a class="nl" href="index.html#guide" target="_blank" rel="noopener">Гайд по уходу</a>
+  <a class="logo" href="index.html" aria-label="Roots Lab — наверх" target="_blank" rel="noopener">Roots Lab</a>
+  <a class="nl" href="shop.html" target="_blank" rel="noopener">Магазин</a>
+  <button class="cartbtn" id="cartBtn" aria-label="Корзина">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a1 1 0 0 0 1 .8h8.9a1 1 0 0 0 1-.8L20 7H6"/></svg>
+    <span class="n" id="cartN">0</span>
+  </button>
+  <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</nav>
+</header>
+<div id="mmenu"><a href="index.html#guide" target="_blank" rel="noopener">Гайд по уходу</a><a href="shop.html" target="_blank" rel="noopener">Магазин</a><button type="button" id="mCart">Корзина <span id="mN"></span></button></div>
+
+<main class="wrap product-main"><a class="product-back" href="shop.html" target="_blank" rel="noopener">← В магазин</a><article class="product-detail" id="product-detail"><div class="product-gallery"><img id="product-photo" alt=""><button class="photo-arrow photo-prev" aria-label="Предыдущее фото">←</button><button class="photo-arrow photo-next" aria-label="Следующее фото">→</button><span class="photo-status" role="status" aria-live="polite"></span></div><div class="product-copy"><h1 id="product-name"></h1><p class="product-price" id="product-price"></p><ul id="product-description"></ul><button class="btn" id="product-add">Добавить в корзину</button></div></article></main><footer>
+  <div class="wrap fg">
+    <div><span class="logo">Roots Lab</span><p>Впустите уют и покой<br>в свою жизнь</p>+7 (937) 222 22‑22</div>
+    <div><h4>Магазин</h4><a href="shop.html#new" target="_blank" rel="noopener">Новинки</a><a href="shop.html#popular" target="_blank" rel="noopener">Популярное</a><a href="shop.html#plants" target="_blank" rel="noopener">Весь ассортимент</a></div>
+    <div><h4>Контакты</h4><a href="mailto:rootslab@gmail.com">rootslab@gmail.com</a><a href="tel:+79237777777">+7 923 777 77 77</a></div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/catalog.js?v=e0454a05c2"></script>
+<script src="js/forms.js?v=1997ccaebf"></script>
+<script src="js/main.js?v=330464e809"></script>
+<script src="js/product.js?v=b2a924a32d"></script>
+<script data-page-links>document.addEventListener('click',event=>{const link=event.target.closest('a[href]');if(!link)return;const href=link.getAttribute('href').trim();if(!href||href.startsWith('#'))return;const destination=new URL(href,location.href);if(!['http:','https:','file:'].includes(destination.protocol))return;link.target='_blank';link.relList.add('noopener');},true);</script><script src="../assets/typography.js?v=e04a71f4ce" defer data-typography></script><div class="portfolio-top-row"><a class="back-to-top" data-portfolio-top href="#top" aria-label="Наверх" title="Наверх"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 15 7-7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div><script src="../assets/portfolio-navigation.js?v=db38068656" defer></script></body>
+</html>
