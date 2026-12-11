@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Стрик для образовательной платформы · Анна Нистратова</title>
+  <meta name="description" content="Концепция раздела образовательной платформы: просмотр видео, учебный стрик, уровни, квесты и достижения. Обезличенное тестовое задание.">
+  <link rel="stylesheet" href="style.css?v=9c5591f6f7">
+  <script src="app.js?v=7ec04cf93d" defer></script>
+  <script src="../assets/typography.js?v=e04a71f4ce" defer data-typography></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="case-header">
+    <div class="case-shell header-inner">
+      <a class="home-link" href="../index.html#portfolio"><span aria-hidden="true">←</span> На главную</a>
+      <button class="section-toggle" type="button" aria-expanded="false" aria-controls="case-navigation">Разделы <span aria-hidden="true">☰</span></button>
+      <nav id="case-navigation" aria-label="Разделы проекта">
+        <a href="#idea">Идея</a><a href="#interface">Макет</a><a href="#mechanics">Механики</a><a href="#references">Референсы</a><a href="#decisions">Решения</a><a href="#components">Компоненты</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="case-hero">
+      <div class="case-shell hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">UI/UX · ОБРАЗОВАТЕЛЬНАЯ ПЛАТФОРМА</p>
+          <h1>Страница со стриком, которая делает учебный прогресс заметным</h1>
+          <div class="project-context">
+            <p class="context-title"><span></span> Тестовое задание для реальной компании</p>
+            <p>Опознавательные элементы компании убраны, маскот заменён. Такого раздела в реальном продукте нет: это концепция для тестового задания.</p>
+          </div>
+          <a class="primary-link" href="#interface">Смотреть макет <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-orbit"></div><div class="art-orbit orbit-small"></div>
+          <span class="art-spark spark-one">✦</span><span class="art-spark spark-two">✦</span>
+          <img class="hero-mascot" src="assets/hedgehog-wave.webp" width="1182" height="1330" alt="" fetchpriority="high">
+        </div>
+      </div>
+      <div class="case-shell project-meta">
+        <div><span>ФОРМАТ</span><p>Раздел сайта</p></div>
+        <div><span>МОЯ РОЛЬ</span><p>UI/UX-дизайнер</p></div>
+        <div><span>В РАБОТЕ</span><p>Компоненты, варианты, Auto Layout</p></div>
+      </div>
+    </section>
+
+    <section class="case-section" id="idea" aria-label="Идея проекта">
+      <div class="case-shell">
+        <div class="section-copy">
+          <p>В основе стрика — просмотр видео на образовательной платформе. Задача раздела — показать регулярность занятий и помочь пользователю видеть свой прогресс.</p><p>К основной механике я добавила уровни, квесты и достижения. Так у пользователя появляются и ближайшая цель, и более длинный путь развития.</p>
+        </div>
+        <div class="learning-flow" aria-label="Основная идея стрика">
+          <div><span class="flow-number">01</span><h3>Смотреть видео</h3><p>Начать с привычного учебного действия.</p></div>
+          <span class="flow-arrow" aria-hidden="true">→</span>
+          <div><span class="flow-number">02</span><h3>Продолжать стрик</h3><p>Видеть последовательность учебных дней.</p></div>
+          <span class="flow-arrow" aria-hidden="true">→</span>
+          <div><span class="flow-number">03</span><h3>Замечать прогресс</h3><p>Двигаться к уровням, квестам и достижениям.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section interface-section" id="interface">
+      <div class="case-shell">
+        <div class="section-heading-row"><div><p class="eyebrow">02 / ИНТЕРФЕЙС</p><h2>Весь прогресс<br>на одной странице</h2></div><p class="section-note">Уровень, история стрика и ближайшие задачи собраны в общем пространстве.</p></div>
+        <figure class="interface-figure">
+          <div class="browser-bar" aria-hidden="true"><div><i></i><i></i><i></i></div><span>Образовательная платформа</span><span>↗</span></div>
+          <a class="full-artwork" href="assets/streak-interface.svg" target="_blank" rel="noopener" aria-label="Открыть полный макет страницы стрика">
+            <img src="assets/streak-interface.svg" width="1323" height="869" alt="Макет стрика: прогресс уровня, календарь учебных дней, ежедневный квест и достижения" loading="lazy">
+          </a>
+          <figcaption><span>Главная страница раздела</span><a href="assets/streak-interface.svg" target="_blank" rel="noopener">Открыть макет целиком <span aria-hidden="true">↗</span></a></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="case-section" id="mechanics">
+      <div class="case-shell">
+        <div class="section-intro mechanics-intro">
+          <div><p class="eyebrow">03 / ГЕЙМИФИКАЦИЯ</p><h2>Больше поводов<br>двигаться дальше</h2></div>
+          <div class="intro-copy"><p>Стрик показывает регулярность. Дополнительные механики дают этой регулярности разные масштабы: задача на сегодня, следующий уровень и личная коллекция достижений.</p></div>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-copy"><span class="feature-index">01 / УРОВНИ</span><h3>Длинная цель</h3><p>Накопленный прогресс превращается в уровни. У пользователя есть ориентир для следующего шага.</p></div>
+            <a class="feature-media levels-media" href="assets/levels.webp" target="_blank" rel="noopener" aria-label="Открыть макет окна с уровнями"><img src="assets/levels.webp" width="2646" height="1738" alt="Окно уровней — от новичка до гуру" loading="lazy"></a>
+          </article>
+          <article class="feature-card">
+            <div class="feature-copy"><span class="feature-index">02 / ДОСТИЖЕНИЯ</span><h3>Личная коллекция</h3><p>Достижения отмечают отдельные действия и этапы обучения, дополняя общий счётчик прогресса.</p></div>
+            <a class="feature-media achievements-media" href="assets/achievements.webp" target="_blank" rel="noopener" aria-label="Открыть макет окна с достижениями"><img src="assets/achievements.webp" width="2646" height="1738" alt="Окно достижений с полученными и закрытыми наградами и подсказкой об условии получения" loading="lazy"></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section references-section" id="references" aria-label="Референсы">
+      <div class="case-shell">
+        <div class="section-copy"><p>В процессе я кратко изучила Duolingo как референс учебного стрика и Steam как пример системы достижений.</p></div>
+        <div class="reference-grid">
+          <article class="reference-card duolingo-reference"><span class="reference-label">ОБРАЗОВАНИЕ И РЕГУЛЯРНОСТЬ</span><h3>Duolingo</h3><p>Референс для основной механики: стрик и возвращение к занятиям.</p></article>
+          <article class="reference-card steam-reference"><span class="reference-label">ПРОГРЕСС И ДОСТИЖЕНИЯ</span><h3>Steam</h3><p>Пример геймификации через достижения. Иконки достижений в тестовом макете взяты из Steam.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section decisions-section" id="decisions">
+      <div class="case-shell">
+        <div class="section-intro"><div><p class="eyebrow">05 / ВЫБОР РЕШЕНИЙ</p><h2>Что осталось<br>за рамками концепции</h2></div><div class="intro-copy"><p>Я рассматривала и другие механики. В итоговый вариант вошли те, которые поддерживают личный учебный прогресс и укладываются в объём раздела.</p></div></div>
+        <div class="decision-list">
+          <article><span class="decision-number">01</span><h3>Лидерборд</h3><div><p>Ученики могут выбирать странные никнеймы. Решила не выводить их в общий рейтинг и оставить фокус на личном прогрессе.</p><span class="decision-status">Не включён в концепцию</span></div></article>
+          <article><span class="decision-number">02</span><h3>Игровая валюта</h3><div><p>Это большой самостоятельный блок интерфейса, который потребовал бы дополнительной проработки. В рамках задания решила не расширять концепцию в эту сторону.</p><span class="decision-status">Отложена за пределы задания</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section components-section" id="components">
+      <div class="case-shell">
+        <div class="section-intro"><div><h2>Единая система</h2></div><div class="intro-copy"><p>Все элементы интерфейса реализованы через компоненты и варианты. В работе активно использовала Auto Layout.</p><p>Часть компонентов не публикую из соображений конфиденциальности.</p></div></div>
+        <div class="build-pillars">
+          <div><span>01</span><h3>Компоненты</h3><p>Общая основа элементов интерфейса.</p></div>
+          <div><span>02</span><h3>Варианты</h3><p>Разные состояния внутри компонентов.</p></div>
+          <div><span>03</span><h3>Auto Layout</h3><p>Структура и взаимное расположение элементов.</p></div>
+        </div>
+        <div class="case-ending"><div><p class="eyebrow">РЕЗУЛЬТАТ</p><p>Основной стрик и дополнительные механики собраны в один раздел образовательной платформы. Работа представлена как обезличенное тестовое задание.</p></div><a class="primary-link" href="../index.html#portfolio">Другие проекты <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="case-footer"><div class="case-shell"><span>Анна Нистратова · UI/UX-дизайн</span><a class="case-top" href="#top" aria-label="Наверх"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 15 7-7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></footer>
+</body>
+</html>
