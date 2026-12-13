@@ -1,7 +1,15 @@
-.projects h2{margin-bottom:24px}
-.portfolio-actions{display:flex;margin-bottom:36px}
-.portfolio-figma-button{display:inline-flex;align-items:center;justify-content:center;width:var(--portfolio-action-width,270px);max-width:100%;min-width:0;height:54px;min-height:54px;padding:12px 16px;flex-shrink:0;align-self:flex-start;border:0;border-radius:999px;background:var(--blue);color:#20333c;font:inherit;font-size:18px;font-weight:600;line-height:1.3;text-align:center;text-decoration:none;transition:background .15s,transform .15s}
+.projects h2{margin-bottom:32px}
+.portfolio-actions{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:32px;margin-bottom:36px;padding:28px 30px;border:1px solid #dcd5c9;border-radius:24px;background:#fffcf6}
+.portfolio-figma-intro{display:flex;align-items:center;gap:20px;min-width:0}
+.portfolio-figma-mark{display:flex;align-items:center;justify-content:center;flex-shrink:0;width:64px;height:64px;border:1px solid #e4d8c8;border-radius:18px;background:#f6eddd;color:var(--rust)}
+.portfolio-figma-mark svg{display:block;width:24px;height:36px}
+.portfolio-figma-copy{min-width:0}
+.portfolio-figma-copy h3{margin:0;font-size:24px;font-weight:600;line-height:1.25;letter-spacing:-.02em;color:var(--ink)}
+.portfolio-figma-copy p{margin:6px 0 0;font-size:16px;line-height:1.45;color:#766a5a}
+.portfolio-figma-button{display:inline-flex;align-items:center;justify-content:center;width:var(--portfolio-action-width,270px);max-width:100%;min-width:0;height:54px;min-height:54px;padding:12px 16px;flex-shrink:0;align-self:center;border:0;border-radius:999px;background:var(--blue);color:#20333c;font:inherit;font-size:18px;font-weight:600;line-height:1.3;text-align:center;text-decoration:none;transition:background .15s,transform .15s}
 a.portfolio-figma-button:hover{background:#c7e6fa;transform:translateY(-2px)}
 .portfolio-figma-button:focus-visible{outline:3px solid #f57755;outline-offset:5px}
-@media(max-width:650px){.projects h2{margin-bottom:20px}.portfolio-actions{margin-bottom:28px}}
+@media(max-width:900px){.portfolio-actions{grid-template-columns:minmax(0,1fr);gap:24px}.portfolio-figma-button{justify-self:start}}
+@media(max-width:650px){.projects h2{margin-bottom:24px}.portfolio-actions{margin-bottom:28px;padding:24px 26px;border-radius:24px}.portfolio-figma-intro{gap:16px}.portfolio-figma-mark{width:48px;height:56px;border-radius:14px}.portfolio-figma-mark svg{width:20px;height:30px}.portfolio-figma-copy h3{font-size:21px}.portfolio-figma-copy p{margin-top:5px}}
+@media(max-width:360px){.portfolio-actions{padding:22px}.portfolio-figma-intro{gap:12px}.portfolio-figma-mark{width:40px;height:48px}.portfolio-figma-copy h3{font-size:20px}}
 @media(prefers-reduced-motion:reduce){.portfolio-figma-button{transition:none}}
