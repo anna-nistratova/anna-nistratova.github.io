@@ -1,0 +1,8 @@
+.projects h2{margin-bottom:32px}
+.portfolio-project-group-title{margin:0 0 28px;font-size:clamp(24px,2.1vw,32px);font-weight:600;line-height:1.25;letter-spacing:-.02em;color:var(--ink)}
+.portfolio-project-group .project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.portfolio-project-group .project-card .card-body h3{min-height:2.6em}
+.portfolio-project-group+.portfolio-project-group{margin-top:64px;padding-top:48px;border-top:1px solid #d6cdc0}
+.contacts h2{margin-top:0;white-space:normal}
+.contacts .wave{margin-top:28px}
+@media(max-width:650px){.portfolio-project-group-title{margin-bottom:20px}.portfolio-project-group .project-grid{grid-template-columns:minmax(0,1fr)}.portfolio-project-group+.portfolio-project-group{margin-top:48px;padding-top:36px}}
