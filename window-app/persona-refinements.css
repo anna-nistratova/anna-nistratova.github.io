@@ -1,0 +1,10 @@
+.persona-visual .persona-brief>div{
+  gap:8px;
+}
+.persona-visual .persona-brief>div>span{
+  font-size:18px;
+  font-weight:600;
+  line-height:1.35;
+  color:#171e2a;
+  padding-top:0;
+}

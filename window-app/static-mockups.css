@@ -1,0 +1,33 @@
+#final-mockups .final-phone-screen{
+  overflow:clip;
+  min-height:0;
+  aspect-ratio:375/710;
+  container-type:inline-size;
+  cursor:default;
+}
+#final-mockups .final-phone-screen::after{
+  content:"";
+  position:absolute;
+  inset:auto 0 0;
+  height:27.2cqw;
+  background:#fff var(--mockup-navigation-image) center bottom/100% auto no-repeat;
+  pointer-events:none;
+}
+body>footer>.container{
+  justify-content:flex-end;
+}
+#final-mockups .phone-scrollbar{
+  display:none;
+}
+#final-mockups .final-phone-screen:is([data-title="Пустое избранное"],[data-title="Избранное"])::before{
+  content:"";
+  position:absolute;
+  z-index:1;
+  left:23%;
+  bottom:27.2cqw;
+  width:12%;
+  height:max(1px,.4cqw);
+  border-radius:999px;
+  background:#0073ff;
+  pointer-events:none;
+}
