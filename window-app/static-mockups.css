@@ -16,6 +16,9 @@
 body>footer>.container{
   justify-content:flex-end;
 }
+body>footer .footer-actions{
+  justify-content:flex-end;
+}
 #final-mockups .phone-scrollbar{
   display:none;
 }
@@ -29,5 +32,16 @@ body>footer>.container{
   height:max(1px,.4cqw);
   border-radius:999px;
   background:#0073ff;
+  pointer-events:none;
+}
+#final-mockups .final-phone-screen[data-title="Фильтры"]::before{
+  content:"";
+  position:absolute;
+  z-index:1;
+  top:149.6cqw;
+  right:8.4%;
+  width:6%;
+  height:4cqw;
+  background:#fff;
   pointer-events:none;
 }
