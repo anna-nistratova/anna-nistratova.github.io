@@ -9,3 +9,4 @@ body :is(.hero .pill,.project-card .project-primary){width:min(300px,var(--portf
 .project-card .card-actions{grid-template-rows:48px 36px}
 .project-card .project-secondary{width:min(300px,var(--portfolio-action-width,300px));max-width:100%}
 @media(max-width:650px){.portfolio-project-group-title{margin-bottom:20px}.portfolio-project-group .project-grid{grid-template-columns:minmax(0,1fr)}.portfolio-project-group+.portfolio-project-group{margin-top:48px;padding-top:36px}}
+body>footer.dark>.container{justify-content:flex-end}
