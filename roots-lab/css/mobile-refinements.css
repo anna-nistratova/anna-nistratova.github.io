@@ -1,0 +1,7 @@
+@media (max-width:599px){
+  #guide,
+  #subscribe,
+  a[href="#guide"]{
+    display:none;
+  }
+}
