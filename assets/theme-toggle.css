@@ -16,3 +16,11 @@ html .theme-slider-ready>button.theme-slider[data-pixel=true]{background:linear-
 .theme-slider[data-pixel=true] .theme-pixel-icon{display:block}
 html .theme-slider-ready>button.theme-slider:focus-visible{outline:3px solid #ac6484;outline-offset:4px}
 @media(prefers-reduced-motion:reduce){.theme-slider-ready .theme-slider,.theme-slider-thumb,.theme-slider-name{transition:none!important}}
+
+/* A solid caption plate keeps scrolling page content from showing through. */
+@media(max-width:600px){
+ .theme-slider-ready>.theme-switch-title,
+ .theme-slider-ready>.case-theme-title{align-self:center;box-sizing:border-box;max-width:100%;padding:6px 12px;border:1px solid #fffaf4;border-radius:12px;background:#f5f1eb;color:#49382f;box-shadow:0 2px 8px #392a2620}
+ html[data-theme=pixel] .theme-slider-ready>.theme-switch-title,
+ html[data-portfolio-theme=pixel] .theme-slider-ready>.case-theme-title{border-color:#76675f;border-radius:0;background:#eee8dd;box-shadow:2px 2px #76675f44}
+}
