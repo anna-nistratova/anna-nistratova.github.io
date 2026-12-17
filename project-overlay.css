@@ -493,9 +493,8 @@ html[data-theme=pixel] .contacts-section .contact-dinosaur{width:88px;height:88p
 .portfolio-computer a.project-card-action{text-decoration:none;box-sizing:border-box}
 
 /* A single work project occupies the left position of the project row. */
-@media(min-width:651px){.portfolio-computer .project-card-grid:has(>.project-preview-card:only-child){justify-content:flex-start;margin-left:0;margin-right:auto}}
+@media(min-width:651px){.portfolio-computer .project-card-grid:has(>.project-preview-card:only-child){justify-content:flex-start}}
 
-@media(min-width:651px){.portfolio-computer .project-card-grid:has(>.project-preview-card:only-child){margin-left:24px;width:calc(100% - 24px)}}
 
 @media(min-width:651px){.portfolio-computer .project-card-grid:has(>.project-preview-card:only-child){transform:translateY(-16px)}}
 
@@ -563,7 +562,6 @@ html[data-theme] .floating-controls{flex-direction:row}
 /* Folder chips share the same left guide as the project row. */
 @media(min-width:651px){
  html[data-theme] .portfolio-computer .project-folder-tabs{width:100%;max-width:536px;margin-left:auto;margin-right:auto;box-sizing:border-box}
- html[data-theme] .portfolio-computer .project-dialog-content:has(.project-card-grid>.project-preview-card:only-child) .project-folder-tabs{margin-left:24px;margin-right:0;width:calc(100% - 24px)}
 }
 @media(max-width:650px){html[data-theme] .portfolio-computer .project-folder-tabs{width:100%;max-width:340px;margin-left:auto;margin-right:auto;box-sizing:border-box}}
 
@@ -721,3 +719,15 @@ html[data-theme] .portfolio-computer .project-pagination button[data-pet-page]:n
  .project-mobile-description{margin:0;padding:2px 4px;color:#493b34;text-align:left;font:400 16px/1.5 Qanelas,Arial,sans-serif;overflow-wrap:break-word}
  html[data-theme=pixel] .project-mobile-description{font-family:monospace}
 }
+
+/* Folder chips use the same row width and left edge as the project cards. */
+@media(min-width:651px){
+ html[data-theme] .portfolio-computer .project-browser-inline .project-dialog-content{--project-row-width:536px}
+ html[data-theme=knit] .portfolio-computer .project-browser-inline .project-dialog-content{--project-row-width:100%}
+ html[data-theme] .portfolio-computer .project-browser-inline .project-dialog-content .project-folder-tabs,
+ html[data-theme] .portfolio-computer .project-browser-inline .project-dialog-content .project-card-grid,
+ html[data-theme] .portfolio-computer .project-browser-inline .project-dialog-content .project-card-grid:has(>.project-preview-card:only-child){width:100%;max-width:var(--project-row-width);margin-left:auto;margin-right:auto}
+ html[data-theme] .portfolio-computer .project-browser-inline .project-dialog-content .project-folder-tabs{justify-content:flex-start}
+}
+@media(min-width:1000px){html[data-theme=pixel] .portfolio-computer .project-browser-inline .project-dialog-content{--project-row-width:640px}}
+@media(max-width:650px){html[data-theme=pixel] .portfolio-computer .project-browser-inline .project-dialog-content .project-folder-tabs{width:100%;max-width:340px;margin-left:auto;margin-right:auto;justify-content:flex-start}}
