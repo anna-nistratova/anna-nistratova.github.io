@@ -45,3 +45,6 @@ body>footer .footer-actions{
   background:#fff;
   pointer-events:none;
 }
+
+/* Prototype thumbnails are static; full-size previews still open on activation. */
+#wireframes .prototype-preview>.prototype-crop{overflow:clip;overscroll-behavior:auto;scrollbar-width:none;cursor:zoom-in;touch-action:auto}
