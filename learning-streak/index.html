@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ru">
-<head>
+<head><script>try{document.documentElement.dataset.portfolioTheme=localStorage.getItem('anna-portfolio-theme')==='pixel'?'pixel':'knit'}catch(e){document.documentElement.dataset.portfolioTheme='knit'}</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Стрик для образовательной платформы · Анна Нистратова</title>
@@ -8,18 +8,12 @@
   <link rel="stylesheet" href="style.css?v=fbf3c4da67">
   <script src="app.js?v=7ec04cf93d" defer></script>
   <script src="../assets/typography.js?v=e04a71f4ce" defer data-typography></script>
-</head>
-<body id="top">
+<link rel="stylesheet" href="../assets/project-qanelas.css?v=f5d664d8b7"><link rel="stylesheet" href="../assets/portfolio-case.css?v=f5add83ee2"><link rel="stylesheet" href="../assets/theme-toggle.css?v=c30614aed7"></head>
+<body id="top" class="app-case-page">
   <a class="skip-link" href="#main">К содержанию</a>
-  <header class="case-header">
-    <div class="case-shell header-inner">
-      <a class="home-link" href="../index.html#portfolio"><span aria-hidden="true">←</span> На главную</a>
-      <button class="section-toggle" type="button" aria-expanded="false" aria-controls="case-navigation">Разделы <span aria-hidden="true">☰</span></button>
-      <nav id="case-navigation" aria-label="Разделы проекта">
+  <header class="app-header case-header header-inner"><a class="home" data-case-navigation href="../index.html#projects"><img class="case-home-dino" data-case-art="knit" src="../assets/contact-dinosaur-knit-refined-1.webp" alt="" width="36" height="36"><img class="case-home-dino" data-case-art="pixel" src="../assets/dinosaur-projects.svg" alt="" width="36" height="36"><span>К портфолио</span></a><nav id="case-navigation" aria-label="Разделы проекта">
         <a href="#idea">Идея</a><a href="#interface">Макет</a><a href="#mechanics">Механики</a><a href="#references">Референсы</a><a href="#decisions">Решения</a><a href="#components">Компоненты</a>
-      </nav>
-    </div>
-  </header>
+      </nav><button class="section-toggle case-hidden-toggle" type="button" aria-expanded="false" aria-controls="case-navigation">Разделы</button></header>
   <main id="main">
     <section class="case-hero">
       <div class="case-shell hero-grid">
@@ -64,10 +58,10 @@
         <div class="section-heading-row"><div><h2>Весь прогресс<br>на одной странице</h2></div><p class="section-note">Уровень, история стрика и ближайшие задачи собраны в общем пространстве.</p></div>
         <figure class="interface-figure">
           <div class="browser-bar" aria-hidden="true"><div><i></i><i></i><i></i></div><span>Образовательная платформа</span><span>↗</span></div>
-          <a class="full-artwork" href="assets/streak-interface-full.png" target="_blank" rel="noopener" aria-label="Открыть полный макет страницы стрика">
+          <a class="full-artwork" href="assets/streak-interface-full-optimized.webp" target="_blank" rel="noopener" aria-label="Открыть полный макет страницы стрика">
             <img src="assets/streak-interface-1323.webp" srcset="assets/streak-interface-1323.webp 1323w, assets/streak-interface-2646.webp 2646w, assets/streak-interface-3969.webp 3969w" sizes="(max-width:600px) calc(100vw - 40px), (max-width:800px) calc(100vw - 56px), (max-width:1190px) calc(100vw - 72px), (max-width:1536px) calc(100vw - 96px), 1440px" width="1323" height="869" alt="Макет стрика: прогресс уровня, календарь учебных дней, ежедневный квест и достижения" loading="lazy" decoding="async">
           </a>
-          <figcaption><span>Главная страница раздела</span><a href="assets/streak-interface-full.png" target="_blank" rel="noopener">Открыть макет целиком <span aria-hidden="true">↗</span></a></figcaption>
+          <figcaption><span>Главная страница раздела</span><a href="assets/streak-interface-full-optimized.webp" target="_blank" rel="noopener">Открыть макет целиком <span aria-hidden="true">↗</span></a></figcaption>
         </figure>
       </div>
     </section>
@@ -122,7 +116,7 @@
         <div class="case-ending"><div><p class="eyebrow">РЕЗУЛЬТАТ</p><p>Основной стрик и дополнительные механики собраны в один раздел образовательной платформы. Работа представлена как обезличенное тестовое задание.</p></div></div>
       </div>
     </section>
-  </main>
+  <section class="case-next" aria-labelledby="case-next-title"><a class="case-next-link" data-case-navigation href="../roots-lab/index.html"><div><span class="case-next-kicker">Следующий проект</span><h2 id="case-next-title">Магазин растений</h2><p>Корзина и адаптив</p><span class="case-next-action">Смотреть проект <span aria-hidden="true">→</span></span></div><div class="case-next-preview" aria-hidden="true"><img src="../assets/roots-lab-monstera.webp" alt="" loading="lazy" width="300" height="400"></div></a></section></main>
   <footer class="case-footer"><div class="case-shell"><a class="case-top" href="#top" aria-label="Наверх"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 15 7-7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></footer>
-</body>
+<div class="case-theme-switch" role="group" aria-label="Тема оформления портфолио"><span class="case-theme-title">Тема оформления</span><button type="button" data-case-theme="knit" aria-pressed="true" aria-label="Вязаная тема"><span aria-hidden="true">≈</span><span class="case-theme-label">Вязаная</span></button><button type="button" data-case-theme="pixel" aria-pressed="false" aria-label="Пиксельная тема"><span aria-hidden="true">▦</span><span class="case-theme-label">Пиксельная</span></button></div><script src="../assets/portfolio-case.js?v=642cba70cb"></script><script src="../assets/theme-toggle.js?v=a081a54bcb"></script></body>
 </html>
