@@ -712,3 +712,12 @@ html[data-theme] .portfolio-computer .project-cover-roots .project-cover-copy p{
 html[data-theme=knit] .portfolio-computer .project-folder-tabs button[aria-selected=false]{background:#b4d65d;color:#35431e}
 html[data-theme=knit] .portfolio-computer .project-folder-tabs button[aria-selected=false]:hover{background:#a5c94b}
 html[data-theme] .portfolio-computer .project-pagination button[data-pet-page]:not([aria-current=page]){background:#d7e9a1;border-color:#aecb67}
+
+/* Keep mobile descriptions below the illustrated cover, at a readable 16px. */
+@media(max-width:650px){
+ html[data-theme] .portfolio-computer .project-preview-card{height:auto;max-height:none;min-height:0}
+ html[data-theme] .portfolio-computer .project-preview-card .project-cover-copy h3{font-size:24px;line-height:1.2;letter-spacing:normal}
+ html[data-theme] .portfolio-computer .project-preview-card .project-cover-copy p{font-size:16px;line-height:1.4;letter-spacing:normal;overflow-wrap:break-word}
+ .project-mobile-description{margin:0;padding:2px 4px;color:#493b34;text-align:left;font:400 16px/1.5 Qanelas,Arial,sans-serif;overflow-wrap:break-word}
+ html[data-theme=pixel] .project-mobile-description{font-family:monospace}
+}
