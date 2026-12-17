@@ -1,0 +1,201 @@
+@font-face{font-family:Local;src:local('Arial');font-display:swap}
+:root{color-scheme:light;--ink:#392a26;--pink:#efb3cb;--blue:#b9dce9;--yellow:#f6e68e}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font-family:Local,Arial,sans-serif}button,a{-webkit-tap-highlight-color:transparent}button{font:inherit;color:inherit}button:focus-visible,a:focus-visible{outline:3px solid #906db2;outline-offset:8px}.hero{height:100svh;min-height:760px;position:relative;overflow:hidden;isolation:isolate}.topbar{position:absolute;z-index:5;top:32px;left:4.5%;right:4.5%;display:flex;align-items:center;justify-content:space-between}.wordmark{font-family:Georgia,serif;font-size:37px;font-style:italic;letter-spacing:-2px;text-decoration:none;color:var(--ink)}.wordmark span{display:inline-block;font-size:30px;color:#ce789e;margin-left:5px}.profession{font-size:11px;letter-spacing:2.5px;margin-left:30px}.note{font-size:12px;line-height:1.5;text-align:right}.intro{position:absolute;z-index:3;top:116px;left:0;right:0;text-align:center;pointer-events:none}.eyebrow{font-size:10px;letter-spacing:3px;color:#937d74}h1{font-size:clamp(34px,3.8vw,56px);font-weight:400;line-height:1.06;letter-spacing:-2px;margin:17px 0}h1 em{font-family:Georgia,serif;font-weight:400;color:#a35e78}.portrait{position:absolute;width:min(890px,105vh);bottom:0;left:50%;transform:translateX(-50%);z-index:1;pointer-events:none;line-height:0}.portrait img{width:100%;height:auto}.eyes{position:absolute;inset:0;width:100%;height:100%}.orbit{position:absolute;z-index:2;width:790px;height:370px;border:1px dashed #dccac1;border-radius:50%;left:50%;top:54%;transform:translate(-50%,-50%) rotate(-12deg);pointer-events:none;mask-image:linear-gradient(to bottom,#000 20%,transparent 84%)}.radial-menu{position:absolute;inset:0;z-index:4;pointer-events:none}.menu-item{position:absolute;pointer-events:auto;border:1.5px solid var(--ink);border-radius:25px;padding:17px 26px 15px;display:grid;grid-template-columns:42px 1fr;align-items:center;text-align:left;column-gap:12px;box-shadow:0 6px 0 var(--ink);cursor:pointer;transition:transform .22s,box-shadow .22s;background:white;min-width:216px;font-size:23px;letter-spacing:-.7px}.menu-item:hover{transform:translateY(-6px) rotate(0deg);box-shadow:0 12px 0 var(--ink)}.menu-item:active{transform:translateY(4px);box-shadow:0 2px 0 var(--ink)}.menu-icon{font-size:44px;grid-row:span 2;line-height:1}.small-label{font-size:11px;letter-spacing:0;margin-top:6px;opacity:.72}.projects{left:calc(50% - 445px);top:45%;background:var(--pink);transform:rotate(-9deg)}.education{right:calc(50% - 445px);top:41%;background:var(--blue);transform:rotate(8deg)}.contacts{right:calc(50% - 470px);top:66%;background:var(--yellow);transform:rotate(-7deg)}.spark{position:absolute;z-index:3;pointer-events:none}.spark-one{font-size:68px;left:calc(50% - 305px);top:30%;color:#be8d6a;transform:rotate(12deg)}.spark-two{font-size:42px;left:calc(50% - 390px);top:72%;color:#d99ab9;transform:rotate(-8deg)}.handwritten{position:absolute;left:calc(50% - 400px);top:62%;font-family:Georgia,serif;font-style:italic;font-size:19px;transform:rotate(-9deg);color:#917666;z-index:3}footer{position:absolute;bottom:22px;left:4.5%;right:4.5%;z-index:5;display:flex;justify-content:space-between;font-size:10px;color:#806e66;letter-spacing:.25px}.cursor-hint span{font-size:16px;margin-left:6px}dialog{border:1.5px solid var(--ink);border-radius:30px;padding:50px 42px;max-width:480px;width:calc(100% - 40px);color:var(--ink);box-shadow:0 9px 0 var(--ink);background:#fffaf6}dialog::backdrop{background:#392a264d;backdrop-filter:blur(8px)}.close{position:absolute;right:18px;top:12px;background:none;border:0;font-size:32px;cursor:pointer}.dialog-kicker{font-size:10px;letter-spacing:2px;color:#9f6b7e}h2{font-family:Georgia,serif;font-weight:400;font-size:42px;letter-spacing:-1px;margin:18px 0}dialog p{font-size:17px;line-height:1.6;color:#806e66}.back{border:1px solid var(--ink);border-radius:12px;padding:12px 20px;margin-top:16px;cursor:pointer;background:var(--pink)}
+@media(min-height:950px){.portrait{width:min(1088px,100vh)}.intro{top:14%}.menu-item{margin-top:20px}}
+@media(max-width:900px){.hero{min-height:740px}.portrait{width:820px}.projects{left:5%;top:43%}.education{right:4%;top:34%}.contacts{right:4%;top:67%}.menu-item{min-width:175px;font-size:20px;padding:14px 18px;grid-template-columns:30px 1fr;gap:7px}.menu-icon{font-size:33px}.orbit{width:620px}.spark-one{left:13%;top:28%}.spark-two{left:12%;top:72%}.handwritten{left:7%;top:61%}footer>span:first-child{max-width:150px}.cursor-hint{max-width:160px;text-align:right}}
+@media(max-width:600px){.hero{min-height:740px;height:100svh}.topbar{top:20px;left:24px;right:24px}.wordmark{font-size:32px}.note{display:none}.profession{font-size:9px;letter-spacing:2px}.intro{top:96px}h1{font-size:39px;letter-spacing:-1.6px}.eyebrow{font-size:9px}.portrait{width:680px;bottom:0}.menu-item{font-size:17px;min-width:0;padding:12px 13px;border-radius:18px;grid-template-columns:25px 1fr;column-gap:7px;box-shadow:0 4px 0 var(--ink)}.menu-icon{font-size:28px}.small-label{display:none}.projects{left:6%;top:36%;transform:rotate(-8deg)}.education{right:5%;top:32%;transform:rotate(8deg)}.contacts{right:5%;top:53%;transform:rotate(-7deg)}.orbit{top:48%;width:410px;height:230px}.spark-one{font-size:41px;left:12%;top:29%}.spark-two{font-size:32px;left:7%;top:63%}.handwritten{left:6%;top:55%;font-size:14px;max-width:90px}footer{bottom:15px;left:24px;right:24px;font-size:9px}.cursor-hint{display:none}footer>span:first-child{max-width:none}.portrait{z-index:1}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
+
+/* Personal wordmark stays readable on compact screens. */
+.wordmark{font-size:clamp(23px,3vw,34px);letter-spacing:-1px}.profession{margin-left:24px}.topbar{gap:20px}.intro h1{margin-top:17px}
+@media(max-width:600px){.topbar{gap:12px}.wordmark{font-size:24px;max-width:180px;line-height:1.05}.profession{margin-left:0;font-size:8px;white-space:nowrap;letter-spacing:1px}}
+
+canvas.eyes{opacity:0}canvas.eyes.ready{opacity:1}
+
+.intro{padding:0 24px}.intro h1{max-width:510px;margin:17px auto 0;font-family:Local,Arial,sans-serif;font-size:18px;font-weight:400;line-height:1.55;letter-spacing:0;text-wrap:pretty}
+@media(max-width:600px){.intro h1{font-size:16px;max-width:340px;line-height:1.5}}
+
+/* Fine monochrome paper grain belongs to the background, behind the portrait. */
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.13;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.94' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23grain)' opacity='.5'/%3E%3C/svg%3E");background-size:180px 180px}
+
+/* Restore the original heading treatment and its serif italic accent. */
+.intro h1{max-width:680px;font-family:Local,Arial,sans-serif;font-size:clamp(22px,2.7vw,28px);line-height:1.25;letter-spacing:-.7px}
+.design-belief{max-width:630px;margin:17px auto 0;font-size:clamp(21px,2.6vw,27px);line-height:1.2;letter-spacing:-.6px;text-wrap:pretty}
+.design-belief em{font-family:Georgia,serif;font-weight:400;font-style:italic;color:#a35e78}
+.menu-icon{grid-row:auto}
+@media(max-width:600px){.intro h1{font-size:16px;line-height:1.4;letter-spacing:-.2px;max-width:340px}.design-belief{font-size:20px;line-height:1.2;max-width:330px;margin-top:12px}}
+
+.menu-icon svg{display:block;width:40px;height:40px;image-rendering:pixelated}.menu-icon{display:flex;align-items:center;justify-content:center}
+@media(max-width:900px){.menu-icon svg{width:32px;height:32px}}
+@media(max-width:600px){.menu-icon svg{width:24px;height:24px}}
+
+/* Native pixel cursor: no pointer interception or delayed DOM follower. */
+@media (hover:hover) and (pointer:fine){html,body,body *{cursor:url("assets/cursor-pink.svg?v=3") 3 2,auto!important}button,a,[role="button"]{cursor:url("assets/cursor-pink.svg?v=3") 3 2,pointer!important}}
+
+@font-face{font-family:Kosko;src:url("assets/Kosko.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+.design-belief em{font-family:Kosko,Georgia,serif;font-style:italic;font-weight:400;font-size:1.12em;color:#a35e78;letter-spacing:0}
+
+.intro h1,.design-belief{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:300}
+.wordmark{font-family:Kosko,Georgia,serif;font-style:normal;font-weight:400;letter-spacing:0;font-size:32px}
+@media(max-width:600px){.wordmark{font-size:25px}}
+
+/* Independent full-length composition. */
+.hero{min-height:760px}
+.intro{top:100px}
+.intro h1{max-width:660px;font-size:21px;line-height:1.3;letter-spacing:-.3px}
+.design-belief{font-size:24px;line-height:1.2;max-width:650px;margin-top:14px}
+.portrait{height:calc(100svh - 275px);max-height:900px;min-height:485px;width:auto;aspect-ratio:2/3;bottom:15px;left:50%;filter:drop-shadow(0 13px 10px #392a260c)}
+.portrait img{height:100%;width:100%;object-fit:contain}
+
+.orbit{top:61%;width:760px;height:370px;transform:translate(-50%,-50%) rotate(-12deg)}
+.projects{left:calc(50% - 415px);top:48%}
+.education{right:calc(50% - 420px);top:43%}
+.contacts{right:calc(50% - 440px);top:70%}
+.spark-one{left:calc(50% - 320px);top:31%}
+.spark-two{left:calc(50% - 300px);top:78%}
+@media(max-width:900px){.hero{min-height:760px}.portrait{width:auto}.projects{left:4%}.education{right:4%}.contacts{right:4%}.orbit{width:650px}}
+@media(max-width:600px){.hero{min-height:800px}.intro{top:91px}.intro h1{font-size:16px;max-width:340px;line-height:1.4}.design-belief{font-size:20px;max-width:340px;margin-top:12px}.portrait{height:calc(100svh - 270px);min-height:530px;max-height:750px;width:auto;bottom:10px}.projects{top:52%;left:4%;font-size:16px}.education{top:32%;right:4%;font-size:16px}.contacts{top:67%;right:4%;font-size:16px}.orbit{width:365px;height:380px;top:61%}.spark-one{top:32%;left:7%;font-size:36px}.spark-two{top:82%;left:7%;font-size:28px}}
+
+.portrait{z-index:3}
+
+/* Larger text, retaining the light weight and the Kosko accent. */
+.intro{pointer-events:none;top:102px}
+.intro h1{max-width:760px;font-size:28px;line-height:1.28;letter-spacing:-.4px}
+.design-belief{max-width:730px;font-size:28px;line-height:1.25;margin-top:18px}
+.portrait{height:calc(100svh - 330px);min-height:430px}
+@media(max-width:600px){.hero{min-height:860px}.intro{top:91px}.intro h1{font-size:18px;line-height:1.4;max-width:350px}.design-belief{font-size:21px;line-height:1.3;max-width:340px;margin-top:14px}.portrait{height:calc(100svh - 335px);min-height:520px;bottom:10px}.education{top:35%}.projects{top:54%}.contacts{top:70%}.spark-one{top:37%}}
+
+
+.spark svg{display:block;width:1em;height:1em;image-rendering:pixelated}
+.spark-one{font-size:52px}.spark-two{font-size:36px}
+@media(max-width:600px){.spark-one{font-size:32px}.spark-two{font-size:26px}}
+
+/* Paper stickers retain the existing pink, blue and yellow identities. */
+body{background:#f0eeec}
+.menu-item{border:7px solid #fff;box-shadow:0 0 0 1px #392a2620,0 7px 12px #392a262b,0 2px 3px #392a261a;border-radius:26px 22px 29px 20px;padding:17px 24px;overflow:visible;background-image:linear-gradient(155deg,#ffffff22,#ffffff00 55%,#392a2608);transition:transform .23s ease,box-shadow .23s ease}
+.menu-item::after{content:"";position:absolute;right:-2px;bottom:-2px;width:19px;height:19px;background:linear-gradient(135deg,#fff0 0 48%,#e0dbd6 49%,#fff 70%);clip-path:polygon(100% 0,100% 100%,0 100%);border-radius:0 0 12px 0;filter:drop-shadow(-1px -1px 1px #392a2626);pointer-events:none}
+.menu-item:hover{transform:translateY(-5px) rotate(-2deg);box-shadow:0 0 0 1px #392a2620,0 13px 20px #392a2633}
+.menu-item:active{transform:translateY(0) scale(.98);box-shadow:0 0 0 1px #392a2620,0 4px 7px #392a2625}
+.intro h1{font-size:20px;line-height:1.4;max-width:710px}
+@media(max-width:600px){.intro h1{font-size:18px}.menu-item{border-width:5px;padding:12px 14px;border-radius:20px 17px 22px 16px}.menu-item::after{width:15px;height:15px}}
+
+@media(max-width:600px){.hero{min-height:820px}.portrait{min-height:500px}}
+
+@font-face{font-family:Qanelas;src:url("assets/Qanelas-Light.otf") format("opentype");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:Qanelas;src:url("assets/Qanelas-Regular.otf") format("opentype");font-weight:400;font-style:normal;font-display:swap}
+.intro{pointer-events:auto}
+.intro h1,.intro .design-belief{font-family:Qanelas,Arial,sans-serif;font-weight:300;font-size:20px;line-height:1.4;letter-spacing:0;max-width:710px}
+.intro .design-belief{margin:14px auto 0}
+.intro .design-belief em{font-size:1em}
+@media(max-width:600px){.intro h1,.intro .design-belief{font-size:18px;max-width:350px}}
+
+/* Flat, contour-cut paper stickers: printed colour, thin edge and close shadow. */
+.menu-item{width:230px;height:200px;min-width:0;padding:0;border:0;border-radius:0;background:none;box-shadow:none;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:7px;isolation:isolate;filter:drop-shadow(1px 2px 1.2px #392a262b);font-family:Qanelas,Arial,sans-serif;font-weight:400;font-size:23px;line-height:1.15;letter-spacing:0;transition:transform .2s ease,filter .2s ease}
+.menu-item::after{display:none}
+.sticker-art{position:absolute;inset:0;width:100%;height:100%;z-index:-1;overflow:visible;pointer-events:none}
+.menu-item .menu-icon svg{width:29px;height:29px}
+.menu-item:hover{box-shadow:none;filter:drop-shadow(1px 3px 1.5px #392a2638);transform:translateY(-2px) rotate(0deg)}
+.menu-item:active{box-shadow:none;filter:drop-shadow(0 1px 1px #392a2620);transform:scale(.98)}
+.projects{top:43%;left:calc(50% - 430px);transform:rotate(-10deg)}
+.education{top:35%;right:calc(50% - 435px);transform:rotate(8deg);font-size:21px}
+.contacts{top:64%;right:calc(50% - 450px);transform:rotate(-8deg);padding-bottom:10px}
+.profession{font-family:Qanelas,Arial,sans-serif;font-weight:400}
+@media(max-width:900px){.menu-item{width:200px;height:175px;font-size:21px}.education{font-size:19px}.projects{left:3%}.education{right:3%}.contacts{right:3%}}
+@media(max-width:600px){.menu-item{width:148px;height:132px;padding:0;gap:5px;font-size:17px}.menu-item .menu-icon svg{width:21px;height:21px}.projects{left:3%;top:51%}.education{right:3%;top:34%;font-size:15px}.contacts{right:3%;top:67%;padding-bottom:7px}}
+
+/* Center icon and label together, independent of the irregular paper contour. */
+.menu-item{padding:0;text-align:center}
+.sticker-content{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:80%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;pointer-events:none}
+.sticker-label{display:block;width:100%;text-align:center;line-height:1.15;white-space:nowrap}
+.menu-item .menu-icon{display:flex;align-items:center;justify-content:center;width:30px;height:30px;margin:0;padding:0;flex:none}
+.menu-item .menu-icon svg{width:29px;height:29px;display:block;margin:0}
+.projects .sticker-content{top:53%}
+.education .sticker-content{top:49%}
+.contacts .sticker-content{top:47%}
+@media(max-width:600px){.sticker-content{gap:5px}.menu-item .menu-icon{width:22px;height:22px}.menu-item .menu-icon svg{width:21px;height:21px}}
+
+/* Pixel contours stay axis-aligned; only the names remain inside. */
+.menu-item{transform:none;filter:drop-shadow(2px 3px 0 #392a261a)}
+.menu-item:hover{transform:translateY(-3px);filter:drop-shadow(2px 5px 0 #392a2620)}
+.menu-item:active{transform:translateY(0);filter:drop-shadow(1px 1px 0 #392a261a)}
+.sticker-content,.projects .sticker-content,.education .sticker-content,.contacts .sticker-content{top:50%;gap:0}
+.contacts .sticker-content{top:48%}
+.sticker-art{shape-rendering:crispEdges;image-rendering:pixelated}
+
+.sticker-art{shape-rendering:auto;image-rendering:auto}
+
+/* Folder label is centered in its body, below the tab; contacts use the flower. */
+.projects .sticker-content{left:50%;top:61.5%;width:78%}
+.contacts .sticker-content{left:51%;top:54%;width:80%}
+
+/* Slightly tilted textured paper, with pixel symbols on the common label axis. */
+.projects{--sticker-angle:-6deg}.education{--sticker-angle:5deg}.contacts{--sticker-angle:-5deg}
+.menu-item{transform:rotate(var(--sticker-angle));filter:drop-shadow(1px 2px 1.2px #392a262b)}
+.menu-item:hover{transform:translateY(-2px) rotate(calc(var(--sticker-angle) - 1deg));filter:drop-shadow(1px 3px 1.5px #392a2633)}
+.menu-item:active{transform:rotate(var(--sticker-angle));filter:drop-shadow(0 1px 1px #392a2620)}
+.sticker-content,.projects .sticker-content,.education .sticker-content,.contacts .sticker-content{gap:7px}
+.menu-item .menu-icon,.menu-item .menu-icon svg{width:26px;height:26px}
+.contacts .sticker-label{transform:translateX(10px)}
+@media(max-width:600px){.projects{--sticker-angle:-4deg}.education{--sticker-angle:4deg}.contacts{--sticker-angle:-4deg}.sticker-content,.projects .sticker-content,.education .sticker-content,.contacts .sticker-content{gap:5px}.menu-item .menu-icon,.menu-item .menu-icon svg{width:20px;height:20px}.contacts .sticker-label{transform:translateX(6px)}}
+
+/* More visible paper grain on the background; labels remain untextured. */
+.hero::before{opacity:.34}
+.contacts .sticker-content{top:50%}
+
+.menu-item .sticker-label{font-family:Kosko,Georgia,serif;font-weight:400;font-style:normal;letter-spacing:0}
+
+.contacts .sticker-label{transform:translateX(16px)}
+@media(max-width:600px){.contacts .sticker-label{transform:translateX(10px)}}
+
+/* Larger menu stickers with proportional lettering. */
+.menu-item{width:265px;height:230px;font-size:26px}
+.education{font-size:24px}
+.projects{left:calc(50% - 450px)}
+.education{right:calc(50% - 455px)}
+.contacts{right:calc(50% - 470px)}
+@media(max-width:900px){.menu-item{width:230px;height:201px;font-size:24px}.education{font-size:22px}.projects{left:2%}.education,.contacts{right:2%}}
+@media(max-width:600px){.menu-item{width:166px;height:148px;font-size:19px}.education{font-size:17px}.projects{left:1%}.education,.contacts{right:1%}}
+
+.intro h1,.intro .design-belief{font-size:22px}
+@media(max-width:600px){.intro h1,.intro .design-belief{font-size:19px}}
+
+/* Independent waist-up version, cropped from the same transparent portrait. */
+.portrait{width:min(820px,88svh);height:calc(100svh - 285px);min-height:475px;max-height:none;aspect-ratio:auto;bottom:0;overflow:hidden;filter:none}
+.portrait img{position:absolute;top:0;left:0;width:100%;height:auto;object-fit:initial}
+.projects{top:48%;left:calc(50% - 465px)}
+.education{top:39%;right:calc(50% - 460px)}
+.contacts{top:69%;right:calc(50% - 475px)}
+.orbit{top:61%;width:810px;height:370px}
+@media(max-width:900px){.portrait{width:min(780px,90svh)}.projects{left:2%}.education{right:2%}.contacts{right:2%}}
+@media(max-width:600px){.portrait{width:600px;height:calc(100svh - 305px);min-height:515px;bottom:0}.projects{left:0;top:55%}.education{right:0;top:34%}.contacts{right:0;top:74%}.orbit{width:390px;height:330px;top:63%}}
+
+@media(max-width:600px){.projects{top:68%}.contacts{top:79%}}
+
+@media(min-width:901px){.projects{left:calc(50% - 515px)}}
+
+.profession{font-size:15px;letter-spacing:2px}
+@media(max-width:600px){.profession{font-size:11px;letter-spacing:1px}}
+
+@media(min-width:601px){.profession{font-size:20px}}
+
+/* Pre-rendered transparent fur: no JavaScript generation on refresh. */
+.sticker-bitmap{inset:-6% -5%;width:110%;height:112%;object-fit:fill;image-rendering:auto}
+
+/* Slightly stronger dotted orbit, still behind the mascot and stickers. */
+.orbit{border-color:#ad8c78;border-width:1.5px;mask-image:none;opacity:.7}
+
+/* Quiet orbit, fading away along its lower trailing arc. */
+.orbit{border-color:#b59b8b;border-width:1px;opacity:.46;mask-image:conic-gradient(from 220deg,transparent 0deg,#000 65deg,#000 235deg,transparent 335deg,transparent 360deg);-webkit-mask-image:conic-gradient(from 220deg,transparent 0deg,#000 65deg,#000 235deg,transparent 335deg,transparent 360deg)}
+/* Fine diagonal thread highlights and a tiny contact shadow suggest embroidery. */
+.menu-item .sticker-label{color:#594039;background:repeating-linear-gradient(128deg,#78574d 0px,#78574d .55px,#49352e .85px,#49352e 1.45px,#b1927c 1.7px,#78574d 2.15px);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(.3px .7px .35px #49302466);-webkit-text-stroke:.16px #674a3d;paint-order:stroke fill}
+.projects .sticker-content{top:55%}
+
+/* Raised running stitches trace the real Kosko glyphs, rather than a texture fill. */
+.menu-item .sticker-label{background:none;-webkit-text-fill-color:initial;-webkit-text-stroke:0;filter:none;color:#654536}
+.embroidered-word{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(.4px .9px .35px #49302470)}
+.embroidered-word text{font-family:Kosko,Georgia,serif;font-size:30px;font-weight:400;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.education .embroidered-word text{font-size:27px}
+.embroidered-word .thread-underlay{stroke:#5a3e32;stroke-width:.7;opacity:.8}
+.embroidered-word .thread-stitches{stroke:#72503b;stroke-width:1.75;stroke-dasharray:1.65 1.05}
+.embroidered-word .thread-highlight{stroke:#bd9572;stroke-width:.45;stroke-dasharray:1.25 1.45;stroke-dashoffset:.15;opacity:.95}
+.label-accessible{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}

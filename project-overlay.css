@@ -1,0 +1,714 @@
+
+/* The wool wallpaper is baked into the curved screen, avoiding a mismatched rectangle. */
+html[data-theme=knit] .portfolio-section .desktop-wallpaper{display:none}
+html[data-theme=knit] .portfolio-section .monitor-stage .desktop-shell{left:23%;top:10.8%;width:49%;height:50.5%;background:transparent;box-shadow:none}
+html{scrollbar-gutter:stable}body.project-dialog-open{overflow:hidden}
+.project-dialog{position:fixed;inset:0;width:min(1100px,calc(100% - 64px));height:min(790px,calc(100dvh - 64px));max-width:1100px;max-height:calc(100dvh - 64px);padding:0;margin:auto;overflow:hidden;border:1px solid #d5c6bb;border-radius:22px;background:#f6f1ea;color:#49382f;box-shadow:0 24px 90px #392a2650;text-align:left}
+.project-dialog[open]{display:flex;flex-direction:column}
+.project-dialog::backdrop{background:#40352d66;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.project-browser-bar{display:flex;align-items:center;gap:15px;flex-shrink:0;min-height:64px;padding:10px 14px 10px 24px;border-bottom:1px solid #d8cbbf;background:#e9dfd4}
+.browser-dots{display:flex;gap:6px;flex-shrink:0}.browser-dots i{width:9px;height:9px;border-radius:50%;background:#c696ac}.browser-dots i:nth-child(2){background:#dbc983}.browser-dots i:nth-child(3){background:#aac0a3}
+.browser-address{font-size:13px;color:#8a7467;display:block;flex:1;background:#fff9f466;border:1px solid #d9cabe;border-radius:9px;min-width:0;padding:7px 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.project-dialog-close{display:grid;place-items:center;flex-shrink:0;width:42px;height:42px;border:1px solid #d0bdaf;border-radius:12px;background:#f8f2eb;color:#71594b;font-size:28px;line-height:1;cursor:pointer}
+.project-dialog-close:hover{background:#e5c4d2;color:#49382f}.project-dialog-close:focus-visible,.project-folder-tabs button:focus-visible{outline:2px solid #9c6f89;outline-offset:3px}
+.project-dialog-content{overflow-y:auto;overscroll-behavior:contain;min-height:0;flex:1;padding:36px 40px 42px}.project-dialog-kicker{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#9e8271}.project-dialog .project-dialog-title{font:46px Kosko,Georgia,serif;letter-spacing:0;font-weight:400;line-height:1.15;margin:12px 0 24px}
+html[data-theme=knit] .project-dialog .project-dialog-title{font-family:Kosko,Georgia,serif!important}
+.project-folder-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}.project-folder-tabs button{border:1px solid #d6c6b7;border-radius:20px;padding:9px 16px;font-size:14px;color:#8a7060;background:none;cursor:pointer}.project-folder-tabs button[aria-pressed=true]{background:#e8c1d1;border-color:#d6a5bd;color:#503b32}
+.project-card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.project-preview-card{overflow:hidden;border:1px solid #ddd0c2;border-radius:17px;background:#fffaf4;min-width:0}.project-cover{position:relative;display:grid;place-items:center;aspect-ratio:16/10;background:#dcc3cd;isolation:isolate}.project-preview-card:nth-child(2) .project-cover{background:#bdd5dd}.project-cover::before{content:'';position:absolute;width:37%;height:65%;border:10px solid #fff7;transform:rotate(-15deg);border-radius:24px;z-index:-1}.project-preview-card:nth-child(2) .project-cover::before{border-radius:50%;transform:rotate(15deg)}.project-cover span{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#6b5352;border:1px solid #fff9;border-radius:16px;background:#fff5;padding:6px 12px}.project-card-info{padding:21px 23px}.project-card-info h3{font-size:21px;line-height:1.25;font-weight:400;margin:0 0 8px}.project-card-info p{margin:0;font-size:15px;line-height:1.4;color:#9e8a7b}.project-preview-card[data-kind=pet] .project-cover{background:#d5dab7}.project-preview-card[data-kind=pet]:nth-child(2) .project-cover{background:#e9d8a4}
+html[data-theme=pixel] .project-dialog{border:3px solid #74695b;border-radius:0;background:#eee9dc;box-shadow:8px 8px 0 #392a2640}html[data-theme=pixel] .project-browser-bar{background:#cfc8b9;border-color:#8f8475}html[data-theme=pixel] .browser-address,html[data-theme=pixel] .project-dialog-close,html[data-theme=pixel] .project-folder-tabs button,html[data-theme=pixel] .project-preview-card,html[data-theme=pixel] .project-cover span,html[data-theme=pixel] .project-cover::before,html[data-theme=pixel] .browser-dots i{border-radius:0}html[data-theme=pixel] .project-dialog,html[data-theme=pixel] .project-dialog button{font-family:monospace}html[data-theme=pixel] .project-dialog .project-dialog-title{font:34px monospace;letter-spacing:-1px}html[data-theme=pixel] .project-card-info h3{font:19px monospace}html[data-theme=pixel] .project-cover::before{border-width:7px}
+@media(max-width:650px){.project-dialog{width:calc(100% - 20px);height:calc(100dvh - 20px);max-height:calc(100dvh - 20px);border-radius:14px}.project-browser-bar{padding:7px 8px 7px 12px;gap:9px;min-height:58px}.browser-dots{gap:4px}.browser-dots i{width:6px;height:6px}.browser-address{font-size:11px;padding:7px 8px}.project-dialog-close{width:40px;height:40px;border-radius:9px}.project-dialog-content{padding:27px 19px 30px}.project-dialog .project-dialog-title{font-size:35px;margin-bottom:20px}.project-dialog-kicker{font-size:10px}.project-folder-tabs{gap:6px;margin-bottom:22px}.project-folder-tabs button{font-size:12px;padding:9px 12px}.project-card-grid{grid-template-columns:1fr;gap:17px}.project-card-info{padding:18px}.project-card-info h3{font-size:20px}.project-card-info p{font-size:14px}html[data-theme=pixel] .project-dialog .project-dialog-title{font-size:26px}}
+
+/* Account for the artwork's asymmetric empty margins, keeping the visible monitor centered. */
+.portfolio-section{overflow-x:clip}
+html[data-theme=knit] .portfolio-section .monitor-stage{transform:translateX(2.5%)}
+html[data-theme=pixel] .portfolio-section .monitor-stage{transform:translateX(2.08%)}
+
+html[data-theme=knit] .portfolio-section .folder .desktop-folder-wool{width:clamp(34px,4.7vw,65px);height:auto;display:block;filter:drop-shadow(1px 2px 1px #392a2626);transition:transform .15s}
+html[data-theme=knit] .portfolio-section .folder:hover .desktop-folder-wool{transform:translateY(-3px)}
+html[data-theme] .hero .intro .design-belief .business-accent{font-size:clamp(30px,3.8vw,42px);line-height:1.08;display:inline-block}
+@media(max-width:600px){html[data-theme=knit] .portfolio-section .folder .desktop-folder-wool{width:29px}}
+
+/* Textile browser: every surface has material, seams and soft padding. */
+html[data-theme=knit] .project-dialog{border:7px solid #e8c8d6;border-radius:26px;background:#f8f2e9;box-shadow:0 24px 80px #49372e55,0 0 0 2px #c79aad,inset 0 0 12px #93736b33}
+html[data-theme=knit] .project-browser-bar{background:#e2afc5 url("assets/scroll-wool.webp") center/160px;background-blend-mode:luminosity;border-bottom:3px solid #c994ac;box-shadow:inset 0 3px 4px #fff8,0 3px 7px #75504e22;padding-top:14px;padding-bottom:14px}
+html[data-theme=knit] .browser-address{background:#f9eee6;border:2px solid #e4cbbf;outline:1px dashed #bb9c8b;outline-offset:-5px;border-radius:14px;box-shadow:inset 1px 2px 4px #79594b22;padding:10px 13px;color:#735446}
+html[data-theme=knit] .browser-dots i{width:12px;height:12px;background-image:url("assets/scroll-wool.webp");background-size:35px;background-blend-mode:luminosity;box-shadow:inset 1px 1px 2px #fff9,1px 2px 2px #65443955}
+html[data-theme=knit] .project-dialog-close{background:#eab6ce url("assets/scroll-wool.webp") center/80px;background-blend-mode:luminosity;border:3px solid #f6dce7;outline:1px dashed #ba8299;outline-offset:-5px;border-radius:14px;box-shadow:1px 3px 3px #8c5c6e44;color:#664331;text-shadow:0 1px #ffeddf}
+html[data-theme=knit] .project-dialog-content{background:linear-gradient(#fff9f0e8,#fff9f0e8),url("assets/scroll-wool.webp") center/190px}
+html[data-theme=knit] .project-folder-tabs button{border:3px solid #ecded0;border-radius:15px;background:#f4e8d8 url("assets/scroll-wool.webp") center/120px;background-blend-mode:luminosity;outline:1px dashed #c3a78e;outline-offset:-6px;box-shadow:1px 3px 4px #61453222;color:#795d4a;padding:11px 17px}
+html[data-theme=knit] .project-folder-tabs button[aria-pressed=true]{background-color:#e4a5c1;border-color:#f6d6e5;outline-color:#a96e8c;color:#56392f;box-shadow:inset 1px 2px 3px #75505c33}
+html[data-theme=knit] .project-preview-card{border:5px solid #e6d6c6;border-radius:22px;outline:1px dashed #c0a287;outline-offset:-4px;box-shadow:2px 4px 8px #72533b1c;background:#faf0e4}
+html[data-theme=knit] .project-cover{background-image:url("assets/scroll-wool.webp");background-size:180px;background-blend-mode:luminosity;box-shadow:inset 0 0 12px #65473522}
+html[data-theme=knit] .project-cover::before{border-style:dashed;border-color:#fff8;box-shadow:1px 2px 3px #76555a33}
+html[data-theme=knit] .project-cover span{border:2px dashed #b79889;background:#fff0e3db;box-shadow:1px 2px 3px #79534222;color:#614434;text-shadow:0 1px #fff8}
+html[data-theme=knit] .project-card-info{background:linear-gradient(#fff5e9e8,#fff5e9e8),url("assets/scroll-wool.webp") center/160px}
+/* Pixel browser: hard steps, saturated chrome and raised square controls. */
+html[data-theme=pixel] .project-dialog{border:4px solid #594468;background:#f4ecdf;box-shadow:8px 8px 0 #59446866;clip-path:polygon(0 8px,8px 8px,8px 0,calc(100% - 8px) 0,calc(100% - 8px) 8px,100% 8px,100% calc(100% - 8px),calc(100% - 8px) calc(100% - 8px),calc(100% - 8px) 100%,8px 100%,8px calc(100% - 8px),0 calc(100% - 8px))}
+html[data-theme=pixel] .project-browser-bar{background:#b89bdb;border-bottom:4px solid #594468;box-shadow:inset 3px 3px #e4cff9}
+html[data-theme=pixel] .browser-address{background:#fff5e4;border:2px solid #594468;box-shadow:inset 2px 2px #c6b7b1;color:#594468}
+html[data-theme=pixel] .browser-dots i{width:10px;height:10px;background:#ef65a3;box-shadow:2px 2px #694065}.browser-dots i:nth-child(2){background-color:#e9ca67}.browser-dots i:nth-child(3){background-color:#8aba76}
+html[data-theme=pixel] .project-dialog-close,html[data-theme=pixel] .project-folder-tabs button{border:2px solid #594468;background:#f6d4e5;box-shadow:inset 2px 2px #fff0f8,inset -2px -2px #ba85a6,3px 3px #59446844;color:#594468}
+html[data-theme=pixel] .project-folder-tabs button[aria-pressed=true]{background:#f67eb4;box-shadow:inset 2px 2px #b44982,inset -2px -2px #ffbedb}
+html[data-theme=pixel] .project-preview-card{border:3px solid #695172;box-shadow:4px 4px #9b819b55;background:#fff4e1}
+html[data-theme=pixel] .project-cover{background-color:#ef91bd;background-image:repeating-linear-gradient(0deg,#fff1 0 2px,transparent 2px 4px)}
+html[data-theme=pixel] .project-preview-card:nth-child(2) .project-cover{background-color:#8cc9e2}
+html[data-theme=pixel] .project-preview-card[data-kind=pet] .project-cover{background-color:#a8d968}
+html[data-theme=pixel] .project-preview-card[data-kind=pet]:nth-child(2) .project-cover{background-color:#ffda5c}
+html[data-theme=pixel] .project-cover::before{transform:none;border:8px solid #fff9;border-style:dashed;box-shadow:5px 5px #785a7b33}
+html[data-theme=pixel] .project-cover span{border:2px solid #695172;background:#fff0df;box-shadow:3px 3px #69517266;color:#594468}
+@media(max-width:650px){html[data-theme=knit] .project-dialog{border-width:5px;border-radius:18px}html[data-theme=knit] .project-browser-bar{gap:7px;padding:8px}html[data-theme=knit] .browser-dots{gap:4px}html[data-theme=knit] .browser-dots i{width:8px;height:8px}html[data-theme=knit] .project-folder-tabs button{padding:10px 12px}html[data-theme=pixel] .project-dialog{border-width:3px}}
+
+/* Keep the textile visible on every cover, including variant-specific colors. */
+html[data-theme=knit] .project-preview-card .project-cover{background-image:linear-gradient(#fff5 0 100%),url("assets/scroll-wool.webp");background-size:auto,180px;background-blend-mode:normal,luminosity}
+html[data-theme=knit] .project-folder-tabs button{background-image:linear-gradient(#fff8 0 100%),url("assets/scroll-wool.webp");background-size:auto,120px;background-blend-mode:normal,luminosity;color:#493329;text-shadow:0 1px #fff9}
+html[data-theme=knit] .project-folder-tabs button[aria-pressed=true]{background-image:linear-gradient(#ffeef555 0 100%),url("assets/scroll-wool.webp")}
+
+html[data-theme=pixel] .project-preview-card:nth-child(2) .project-cover::before{border-radius:0;transform:none}
+
+/* Warm chenille boucle, matching the fluffy flower applique. */
+html[data-theme=knit] .project-dialog{border-color:#f5dec0;background:#fff5e7;box-shadow:0 24px 80px #66473144,0 0 0 2px #cba782,inset 0 0 12px #93734f22}
+html[data-theme=knit] .project-browser-bar{background:#edc29e url("assets/boucle-cream.webp") center/160px;background-blend-mode:multiply;border-color:#d5ab88;box-shadow:inset 0 3px 4px #fff8,0 3px 7px #75502e22}
+html[data-theme=knit] .browser-address{background:#fff5e6 url("assets/boucle-cream.webp") center/200px;background-blend-mode:soft-light;border-color:#e7ceb0;outline-color:#c3a585;color:#6b4933;box-shadow:inset 1px 2px 4px #79552b15}
+html[data-theme=knit] .browser-dots i{background-image:url("assets/boucle-cream.webp");background-size:45px;background-blend-mode:multiply;background-color:#dc9472;box-shadow:inset 1px 1px 2px #fff9,1px 2px 2px #76522f44}
+html[data-theme=knit] .browser-dots i:nth-child(2){background-color:#e4bd6d}html[data-theme=knit] .browser-dots i:nth-child(3){background-color:#bdb17c}
+html[data-theme=knit] .project-dialog-close{background:#e8bc99 url("assets/boucle-cream.webp") center/100px;background-blend-mode:multiply;border-color:#f7e1c4;outline-color:#b98f6c;color:#6a442c;box-shadow:1px 3px 3px #8c643844}
+html[data-theme=knit] .project-dialog-content{background:linear-gradient(#fff9eeaa,#fff9eeaa),url("assets/boucle-cream.webp") center/210px}
+html[data-theme=knit] .project-folder-tabs button{background:#f4dfbf url("assets/boucle-cream.webp") center/160px;background-blend-mode:multiply;border-color:#f8e9d1;outline-color:#be9b75;color:#62442d;text-shadow:0 1px #fff9;box-shadow:1px 3px 4px #61453222}
+html[data-theme=knit] .project-folder-tabs button[aria-pressed=true]{background:#e6b18a url("assets/boucle-cream.webp") center/160px;background-blend-mode:multiply;border-color:#f5d2af;outline-color:#ad7c55;color:#55351f;box-shadow:inset 1px 2px 3px #75502e22}
+html[data-theme=knit] .project-preview-card{border-color:#ead3b3;outline-color:#bc9970;background:#fff3df}
+html[data-theme=knit] .project-preview-card .project-cover{background:#f2c4a4 url("assets/boucle-cream.webp") center/200px;background-blend-mode:multiply}
+html[data-theme=knit] .project-preview-card:nth-child(2) .project-cover{background:#eed79e url("assets/boucle-cream.webp") center/200px;background-blend-mode:multiply}
+html[data-theme=knit] .project-preview-card[data-kind=pet] .project-cover{background-color:#d9ce9e}html[data-theme=knit] .project-preview-card[data-kind=pet]:nth-child(2) .project-cover{background-color:#edc286}
+html[data-theme=knit] .project-cover::before{border-color:#fff6e2aa;box-shadow:1px 2px 3px #76553222}
+html[data-theme=knit] .project-cover span{border-color:#b79871;background:#fff4dfde;color:#66472f;box-shadow:1px 2px 3px #79532222}
+html[data-theme=knit] .project-card-info{background:linear-gradient(#fff6e4c9,#fff6e4c9),url("assets/boucle-cream.webp") center/210px}
+html[data-theme=knit] .project-card-info p{color:#8f7258}
+html[data-theme=knit] ::-webkit-scrollbar-thumb,html[data-theme=knit]::-webkit-scrollbar-thumb{background:#df8ac1 url("assets/boucle-cream.webp") center/90px;background-blend-mode:multiply;box-shadow:inset 1px 0 2px #fff8,inset -1px 0 2px #8e466b33}
+
+/* Palette shared with the home-page appliques: blue, rose, sage, cocoa. */
+html[data-theme=knit] .project-dialog{border-color:#e4d4c3;box-shadow:0 24px 80px #59413244,0 0 0 2px #ad917c;color:#594132}
+html[data-theme=knit] .project-browser-bar{background-color:#96c9ff;border-bottom-color:#9bb2bc}
+html[data-theme=knit] .browser-address{background-color:#fffaf1;border-color:#e1d4c5;outline-color:#ad9481;color:#594132}
+html[data-theme=knit] .browser-dots i{background-color:#e3acd0}html[data-theme=knit] .browser-dots i:nth-child(2){background-color:#a6c5ed}html[data-theme=knit] .browser-dots i:nth-child(3){background-color:#bdcfa6}
+html[data-theme=knit] .project-dialog-close{background-color:#e4b5d2;border-color:#f6e2eb;outline-color:#b38b9a;color:#594132}
+html[data-theme=knit] .project-dialog-content{background:linear-gradient(#fffdf4dc,#fffdf4dc),url("assets/boucle-cream.webp") center/210px}
+html[data-theme=knit] .project-folder-tabs button{background-color:#bed2ac;border-color:#e3ebd7;outline-color:#97a17c;color:#594132}
+html[data-theme=knit] .project-folder-tabs button[aria-pressed=true]{background-color:#e5b3d2;border-color:#f7dce9;outline-color:#b18b9b;color:#594132}
+html[data-theme=knit] .project-preview-card{border-color:#dfd1c0;outline-color:#b29983}
+html[data-theme=knit] .project-preview-card .project-cover{background-color:#e6b5d3}
+html[data-theme=knit] .project-preview-card:nth-child(2) .project-cover{background-color:#96c9ff}
+html[data-theme=knit] .project-preview-card[data-kind=pet] .project-cover{background-color:#bed2ac}
+html[data-theme=knit] .project-preview-card[data-kind=pet]:nth-child(2) .project-cover{background-color:#c3a78e}
+html[data-theme=knit] .project-cover span{border-color:#aa927b;background:#fffbefdf;color:#594132}
+html[data-theme=knit] .project-card-info{background:linear-gradient(#fffaf1d9,#fffaf1d9),url("assets/boucle-cream.webp") center/210px}
+html[data-theme=knit] .project-card-info p{color:#8a705e}
+
+/* Real first case: use the supplied application screen as a phone mockup. */
+html[data-theme] .project-preview-card .project-cover.project-cover-app{background:#dcecff;display:block;overflow:hidden}
+html[data-theme] .project-cover.project-cover-app::before{display:none}
+.project-cover-app .project-cover-image{display:block;width:100%;height:100%;object-fit:cover;image-rendering:auto}
+
+/* Plain, readable folder chips. */
+html[data-theme=knit] .project-folder-tabs button{background:#edf1e8;border:1.5px solid #aeb8a1;outline:none;border-radius:12px;box-shadow:none;color:#493b30;text-shadow:none;font-size:15px;line-height:1.3;padding:11px 17px}
+html[data-theme=knit] .project-folder-tabs button[aria-pressed=true]{background:#e8c0d0;border-color:#ad7c91;outline:none;box-shadow:none;color:#422e35}
+html[data-theme=knit] .project-folder-tabs button:hover{background:#f5dce6;border-color:#ad7c91}
+html[data-theme=knit] .project-folder-tabs button:focus-visible{outline:2px solid #7d5577;outline-offset:3px}
+/* A tiny dragon runs across the width of the title, turning at its ends. */
+.project-dialog-heading{position:relative;width:fit-content;max-width:100%;padding-top:34px}
+.title-dragon-runner{position:absolute;top:3px;left:0;width:42px;height:35px;pointer-events:none;animation:dragon-across-title 9s linear infinite}
+.title-dragon-direction{display:block;width:100%;height:100%;animation:dragon-turn 9s steps(1,end) infinite}
+.title-dragon{display:block;width:42px;height:35px;image-rendering:pixelated;filter:drop-shadow(0 2px 0 #59413222);animation:dragon-run-bounce .24s steps(2,end) infinite}
+.project-dialog:not([open]) .title-dragon-runner,.project-dialog:not([open]) .title-dragon-direction,.project-dialog:not([open]) .title-dragon{animation-play-state:paused}
+@keyframes dragon-across-title{0%,100%{left:0}50%{left:calc(100% - 42px)}}
+@keyframes dragon-turn{0%{transform:scaleX(1)}50%{transform:scaleX(-1)}}
+@keyframes dragon-run-bounce{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-3px) rotate(3deg)}}
+@media(max-width:650px){html[data-theme=knit] .project-folder-tabs button{font-size:13px;padding:10px 12px}.project-dialog-heading{padding-top:30px}.title-dragon-runner{top:0}}
+@media(prefers-reduced-motion:reduce){.title-dragon-runner,.title-dragon-direction,.title-dragon{animation:none}}
+
+.title-dragon-runner{top:16px}@media(max-width:650px){.title-dragon-runner{top:14px}}
+
+/* Pixel fire follows the dragon's facing direction. */
+.title-dragon-fire{position:absolute;left:36px;top:7px;width:30px;height:19px;transform-origin:0 50%;opacity:0;animation:dragon-fire-burst 2.8s steps(1,end) infinite;pointer-events:none}
+.title-dragon-fire svg{display:block;width:100%;height:100%;overflow:visible}
+.dragon-fire-sparks{animation:dragon-fire-sparks .24s steps(2,end) infinite}
+.title-dragon-runner{top:22px}
+@keyframes dragon-fire-burst{0%,32%,64%,100%{opacity:0;transform:scaleX(.25) scaleY(.65)}36%{opacity:1;transform:scaleX(.65) scaleY(.8)}42%{opacity:1;transform:scaleX(1) scaleY(1)}48%{opacity:1;transform:scaleX(.8) scaleY(.9)}54%{opacity:1;transform:scaleX(1.1) scaleY(1)}60%{opacity:1;transform:scaleX(.65) scaleY(.75)}}
+@keyframes dragon-fire-sparks{0%,100%{transform:translate(0,0);opacity:1}50%{transform:translate(4px,-1px);opacity:.5}}
+.project-dialog:not([open]) .title-dragon-fire{animation-play-state:paused}
+@media(max-width:650px){.title-dragon-runner{top:20px}.title-dragon-fire{width:24px;height:16px;top:8px}}
+@media(prefers-reduced-motion:reduce){.title-dragon-fire{display:none}.dragon-fire-sparks{animation:none}}
+
+/* Plush dragon for wool; the original pixel sprite remains in pixel mode. */
+html[data-theme=knit] .title-dragon[data-theme-art=knit]{image-rendering:auto;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 1px 1px #59413222)}
+html[data-theme=knit] .title-dragon-fire{top:12px}
+
+/* The portfolio is a wide responsive monitor with a real inline browser. */
+html[data-theme] .portfolio-section{padding:64px 24px 80px;overflow:visible}
+.portfolio-monitor{width:100%;max-width:1480px;margin:0 auto;border:70px solid transparent;position:relative;isolation:isolate;border-image-slice:220;border-image-repeat:stretch;filter:drop-shadow(0 10px 12px #49372b18)}
+html[data-theme=knit] .portfolio-monitor{border-image-source:url("assets/portfolio-wide-wool-frame.webp")}
+html[data-theme=pixel] .portfolio-monitor{border-image-source:url("assets/portfolio-wide-pixel-frame.svg");border-image-slice:180;filter:drop-shadow(6px 6px 0 #59413222)}
+html[data-theme] .portfolio-section .project-browser-inline{position:relative;inset:auto;display:flex;flex-direction:column;width:auto;height:auto;min-height:0;max-height:none;max-width:none;margin:-14px;border:0;border-radius:20px;box-shadow:none;clip-path:none;overflow:hidden;text-align:left;z-index:-1}
+html[data-theme=pixel] .portfolio-section .project-browser-inline{border-radius:0;border:3px solid #6f6154}
+html[data-theme] .project-browser-inline .project-browser-bar{min-height:60px;padding:12px 20px;gap:12px}
+html[data-theme] .project-browser-inline .project-dialog-content{overflow:visible;min-height:0;flex:auto;padding:30px 32px 36px}
+html[data-theme] .project-browser-inline .project-dialog-title{font-size:clamp(34px,3.8vw,48px);margin-top:12px;margin-bottom:24px}
+html[data-theme=pixel] .project-browser-inline .project-dialog-title{font-size:clamp(24px,3vw,34px)}
+.project-browser-inline .project-card-grid{gap:24px}
+.project-browser-inline .project-dialog-heading{padding-top:34px}
+.project-browser-inline .title-dragon-runner,.project-browser-inline .title-dragon-direction,.project-browser-inline .title-dragon,.project-browser-inline .title-dragon-fire{animation-play-state:running!important}
+html[data-theme=knit] .project-folder-tabs button[aria-selected=true]{background:#e8c0d0;border-color:#ad7c91;outline:none;box-shadow:none;color:#422e35}
+html[data-theme=pixel] .project-folder-tabs button[aria-selected=true]{background:#f67eb4;box-shadow:inset 2px 2px #b44982,inset -2px -2px #ffbedb}
+@media(min-width:1500px){html[data-theme] .portfolio-section{padding-left:40px;padding-right:40px}}
+@media(max-width:850px){.portfolio-monitor{border-width:46px}html[data-theme] .portfolio-section{padding-left:14px;padding-right:14px}html[data-theme] .portfolio-section .project-browser-inline{margin:-9px}html[data-theme] .project-browser-inline .project-dialog-content{padding:24px 22px 28px}.project-browser-inline .project-card-grid{gap:18px}}
+@media(max-width:650px){html[data-theme] .portfolio-section{padding:44px 10px 55px}.portfolio-monitor{border-width:24px}html[data-theme] .portfolio-section .project-browser-inline{margin:-5px;border-radius:10px}html[data-theme=pixel] .portfolio-section .project-browser-inline{border-radius:0;border-width:2px}html[data-theme] .project-browser-inline .project-browser-bar{min-height:46px;padding:9px 10px;gap:8px}html[data-theme] .project-browser-inline .browser-address{font-size:10px;padding:7px 8px}html[data-theme] .project-browser-inline .project-dialog-content{padding:16px 14px 22px}html[data-theme] .project-browser-inline .project-dialog-title{font-size:32px;line-height:1.15;margin-bottom:20px}html[data-theme=pixel] .project-browser-inline .project-dialog-title{font-size:24px}.project-browser-inline .project-card-grid{grid-template-columns:1fr;gap:18px}.project-browser-inline .project-folder-tabs{gap:8px;flex-wrap:wrap;margin-bottom:24px}html[data-theme=knit] .project-browser-inline .project-folder-tabs button{font-size:12px;padding:9px 11px}.project-browser-inline .project-dialog-heading{padding-top:34px}.project-browser-inline .title-dragon-runner{top:22px}.project-browser-inline .project-card-info{padding:17px}.project-browser-inline .project-card-info h3{font-size:20px}}
+@media(prefers-reduced-motion:reduce){.project-browser-inline .title-dragon-runner,.project-browser-inline .title-dragon-direction,.project-browser-inline .title-dragon{animation:none}}
+
+/* Restore the original complete computer; keep the browser live in its screen. */
+.portfolio-computer{position:relative;width:min(1320px,100%);aspect-ratio:9/8;margin:0 auto;overflow:hidden}
+.portfolio-computer-art{position:absolute;width:133.333%;height:100%;max-width:none;left:-13.5%;top:0;object-fit:fill;pointer-events:none}
+html[data-theme=knit] .portfolio-computer-art{mask-image:linear-gradient(to right,transparent,#000 4%,#000 96%,transparent),linear-gradient(to bottom,transparent,#000 1%,#000 99%,transparent);mask-composite:intersect;-webkit-mask-image:linear-gradient(to right,transparent,#000 4%,#000 96%,transparent),linear-gradient(to bottom,transparent,#000 1%,#000 99%,transparent);-webkit-mask-composite:source-in}
+html[data-theme] .portfolio-computer .project-browser-inline{position:absolute;left:17.2%;top:10.8%;width:65.3%;height:50.5%;min-height:0;max-height:none;inset:auto;margin:0;border:0;border-radius:4%;box-shadow:inset 0 0 12px #493b2933;z-index:1;container-type:inline-size;overflow:hidden}
+html[data-theme=knit] .portfolio-computer .project-browser-inline{left:17.2%;top:10.8%}
+html[data-theme=pixel] .portfolio-computer .project-browser-inline{left:18.2%;top:11.2%;width:64.2%;height:50.4%;border:0;border-radius:0}
+html[data-theme] .portfolio-computer .project-browser-bar{padding:7px 12px;min-height:40px;gap:8px;flex-shrink:0}
+html[data-theme] .portfolio-computer .browser-address{font-size:clamp(9px,1.9cqw,12px);padding:6px 9px;border-radius:10px}
+html[data-theme] .portfolio-computer .browser-dots i{width:7px;height:7px}
+html[data-theme] .portfolio-computer .project-dialog-content{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:16px 18px 22px}
+html[data-theme] .portfolio-computer .project-dialog-title{font-size:clamp(22px,5cqw,34px);line-height:1.15;margin:8px 0 17px}
+html[data-theme=pixel] .portfolio-computer .project-dialog-title{font-size:clamp(18px,4cqw,27px)}
+.portfolio-computer .project-dialog-heading{padding-top:30px}
+.portfolio-computer .title-dragon-runner{top:14px}
+html[data-theme] .portfolio-computer .project-folder-tabs{margin-bottom:18px;gap:7px}
+html[data-theme] .portfolio-computer .project-folder-tabs button{font-size:clamp(10px,2.1cqw,13px);padding:8px 11px}
+.portfolio-computer .project-card-grid{gap:14px}
+.portfolio-computer .project-card-info{padding:13px 15px}
+html[data-theme] .portfolio-computer .project-card-info h3{font-size:clamp(16px,2.8cqw,20px)}
+.portfolio-computer .project-card-info p{font-size:clamp(12px,2cqw,14px)}
+@media(max-width:650px){html[data-theme] .portfolio-section{padding:42px 0 35px}.portfolio-computer{width:100%;aspect-ratio:9/8}html[data-theme] .portfolio-computer .project-browser-bar{min-height:31px;padding:4px 6px;gap:4px}html[data-theme] .portfolio-computer .browser-address{font-size:8px;padding:4px 5px;border-width:1px;outline:none;border-radius:6px}html[data-theme] .portfolio-computer .browser-dots{gap:2px}html[data-theme] .portfolio-computer .browser-dots i{width:4px;height:4px}html[data-theme] .portfolio-computer .project-dialog-content{padding:10px 10px 16px}.portfolio-computer .project-dialog-heading{padding-top:25px}html[data-theme] .portfolio-computer .project-dialog-title{font-size:22px;margin-top:5px;margin-bottom:12px}html[data-theme=pixel] .portfolio-computer .project-dialog-title{font-size:18px}.portfolio-computer .title-dragon-runner{top:9px;width:32px;height:27px}.portfolio-computer .title-dragon{width:32px;height:27px}.portfolio-computer .title-dragon-fire{left:28px;top:6px;width:22px;height:14px}html[data-theme=knit] .portfolio-computer .title-dragon-fire{top:9px}html[data-theme] .portfolio-computer .project-folder-tabs{gap:5px;margin-bottom:14px}html[data-theme] .portfolio-computer .project-folder-tabs button{font-size:10px;padding:8px 9px}.portfolio-computer .project-card-grid{grid-template-columns:1fr;gap:14px}.portfolio-computer .project-card-info{padding:12px}html[data-theme] .portfolio-computer .project-card-info h3{font-size:16px}.portfolio-computer .project-card-info p{font-size:12px}}
+
+html[data-theme=knit] .portfolio-computer .project-browser-inline{left:17.2%;top:10.8%}html[data-theme=pixel] .portfolio-computer .project-browser-inline{left:18.2%;top:11.2%}
+
+html[data-theme=pixel] .portfolio-computer .browser-address{border-radius:0}
+
+/* The casing sits in front; its precisely cut screen opening reveals the browser. */
+.portfolio-computer-art{z-index:2;pointer-events:none}
+html[data-theme=knit] .portfolio-computer-art[data-theme-art=knit]{mask-image:url("assets/computer-screen-mask.svg"),linear-gradient(to right,transparent,#000 4%,#000 96%,transparent),linear-gradient(to bottom,transparent,#000 1%,#000 99%,transparent);mask-size:100% 100%;mask-repeat:no-repeat;mask-composite:intersect;-webkit-mask-image:url("assets/computer-screen-mask.svg"),linear-gradient(to right,transparent,#000 4%,#000 96%,transparent),linear-gradient(to bottom,transparent,#000 1%,#000 99%,transparent);-webkit-mask-size:100% 100%;-webkit-mask-repeat:no-repeat;-webkit-mask-composite:source-in}
+html[data-theme=pixel] .portfolio-computer-art[data-theme-art=pixel]{mask-image:url("assets/computer-pixel-screen-mask.svg");mask-size:100% 100%;mask-repeat:no-repeat;-webkit-mask-image:url("assets/computer-pixel-screen-mask.svg");-webkit-mask-size:100% 100%;-webkit-mask-repeat:no-repeat}
+html[data-theme=knit] .portfolio-computer .project-browser-inline{left:16.55%;top:9.85%;width:66%;height:53.4%;border-radius:0;box-shadow:none}
+html[data-theme=pixel] .portfolio-computer .project-browser-inline{left:18.08%;top:11.05%;width:64.5%;height:50.6%;border-radius:0;box-shadow:none}
+html[data-theme=knit] .portfolio-computer .project-browser-bar{padding:12px 24px 8px;min-height:48px}
+html[data-theme=knit] .portfolio-computer .project-browser-inline::after{content:'';position:absolute;inset:0;pointer-events:none;z-index:4;box-shadow:inset 0 0 13px #3a342c26;background:linear-gradient(120deg,#fff1,transparent 35%)}
+@media(max-width:650px){html[data-theme=knit] .portfolio-computer .project-browser-bar{padding:7px 12px 5px;min-height:34px}}
+
+/* Desktop/tablet: a regular window sits safely inside the curved CRT opening. */
+.computer-screen-backplate{position:absolute;left:16.55%;top:9.85%;width:66%;height:53.4%;z-index:0;background:#b8ced9;pointer-events:none}
+html[data-theme=knit] .computer-screen-backplate{background:#a9c7e4 url("assets/boucle-cream.webp") center/180px;background-blend-mode:multiply}
+html[data-theme=pixel] .computer-screen-backplate{left:18.08%;top:11.05%;width:64.5%;height:50.6%;background:#a5c5d8}
+html[data-theme=knit] .portfolio-computer .project-browser-inline{left:19.3%;top:13.5%;width:60.8%;height:46.3%;border:1px solid #8da7ac;border-radius:12px;box-shadow:0 3px 8px #253d5140}
+html[data-theme=pixel] .portfolio-computer .project-browser-inline{left:19.4%;top:12.4%;width:61.8%;height:47.7%;border:2px solid #6f6154;border-radius:0;box-shadow:3px 3px #344c5538}
+html[data-theme=knit] .portfolio-computer .project-browser-bar{padding:7px 12px;min-height:40px}
+html[data-theme=knit] .portfolio-computer .project-browser-inline::after{display:none}
+/* Phones: show the actual projects section directly, without hardware or browser chrome. */
+@media(max-width:650px){
+html[data-theme] .portfolio-section{padding:44px 20px 52px}
+.portfolio-computer{width:100%;aspect-ratio:auto;overflow:visible}
+html[data-theme] .portfolio-computer-art,.computer-screen-backplate{display:none!important}
+html[data-theme] .portfolio-computer .project-browser-inline{position:relative;inset:auto;left:auto;top:auto;width:100%;height:auto;min-height:0;max-height:none;margin:0;border:0;border-radius:0;box-shadow:none;background:transparent;overflow:visible;container-type:normal}
+html[data-theme] .portfolio-computer .project-browser-bar{display:none}
+html[data-theme] .portfolio-computer .project-dialog-content{padding:0;overflow:visible;min-height:0;flex:auto;background:transparent}
+.portfolio-computer .project-dialog-heading{padding-top:32px}
+html[data-theme] .portfolio-computer .project-dialog-title{font-size:34px;margin:6px 0 22px}
+html[data-theme=pixel] .portfolio-computer .project-dialog-title{font-size:26px}
+.portfolio-computer .title-dragon-runner{top:18px;width:42px;height:35px}
+.portfolio-computer .title-dragon{width:42px;height:35px}
+.portfolio-computer .title-dragon-fire{left:36px;top:7px;width:30px;height:19px}
+html[data-theme=knit] .portfolio-computer .title-dragon-fire{top:12px}
+html[data-theme] .portfolio-computer .project-folder-tabs{margin-bottom:24px;gap:8px}
+html[data-theme] .portfolio-computer .project-folder-tabs button{font-size:14px;padding:11px 15px;min-height:44px}
+.portfolio-computer .project-card-grid{grid-template-columns:1fr;gap:22px}
+.portfolio-computer .project-card-info{padding:19px}
+html[data-theme] .portfolio-computer .project-card-info h3{font-size:22px}
+.portfolio-computer .project-card-info p{font-size:15px;line-height:1.45}
+}
+
+/* Actual transparent assets: no CSS approximation is needed for either opening. */
+html[data-theme] .portfolio-computer .portfolio-computer-art{mask-image:none!important;-webkit-mask-image:none!important;z-index:2;pointer-events:none}
+html[data-theme] .portfolio-computer .project-browser-inline{z-index:1}
+.computer-screen-backplate{z-index:0}
+
+/* Fill the real screen cutout completely; the transparent casing defines its edges. */
+@media(min-width:651px){
+html[data-theme=knit] .portfolio-computer .project-browser-inline{left:16.55%;top:9.85%;width:66%;height:53.4%;border:0;border-radius:0;box-shadow:none}
+html[data-theme=pixel] .portfolio-computer .project-browser-inline{left:18.08%;top:11.05%;width:64.5%;height:50.6%;border:0;border-radius:0;box-shadow:none}
+html[data-theme=knit] .portfolio-computer .project-browser-bar{padding:14px 26px 8px;min-height:50px}
+}
+
+/* Keep the dragon's running track, without duplicating the active tab as a heading. */
+html[data-theme] .portfolio-computer .project-dialog-heading{width:min(300px,100%);max-width:100%;height:38px;padding:0;margin:0 0 12px}
+html[data-theme] .portfolio-computer .title-dragon-runner{top:0}
+@media(min-width:651px){html[data-theme] .portfolio-computer .project-dialog-content{padding-top:28px}}
+
+/* Same computer scale, with no keyboard and no empty keyboard footprint. */
+@media(min-width:651px){
+.portfolio-computer{aspect-ratio:4/3}
+.portfolio-computer-art{height:auto;aspect-ratio:3/2}
+html[data-theme=knit] .portfolio-computer .project-browser-inline,.computer-screen-backplate{left:16.55%;top:11.674%;width:66%;height:63.289%}
+html[data-theme=pixel] .portfolio-computer .project-browser-inline,html[data-theme=pixel] .computer-screen-backplate{left:18.08%;top:13.096%;width:64.5%;height:59.97%}
+html[data-theme] .portfolio-computer .project-dialog-content{padding:30px 32px 32px}
+}
+/* Narrow portrait cards, centred with generous space against the screen edges. */
+.portfolio-computer .project-card-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:424px;gap:24px;margin-inline:auto}
+html[data-theme] .portfolio-computer .project-cover{aspect-ratio:4/5}
+.portfolio-computer .project-card-info{padding:15px 16px}
+@media(max-width:850px) and (min-width:651px){html[data-theme] .portfolio-computer .project-dialog-content{padding:28px 25px 28px}.portfolio-computer .project-card-grid{gap:18px}}
+@media(max-width:650px){html[data-theme] .portfolio-computer .project-dialog-content{padding:0 12px 16px}.portfolio-computer .project-card-grid{grid-template-columns:1fr;max-width:300px;gap:24px}.portfolio-computer .project-card-info{padding:19px}}
+
+/* Larger portrait cards and readable labels, with room around the grid. */
+.portfolio-computer .project-card-grid{max-width:536px;gap:26px}
+html[data-theme] .portfolio-computer .project-cover span{font-size:clamp(14px,2.4cqw,18px);letter-spacing:1px;padding:8px 13px}
+@media(max-width:850px) and (min-width:651px){.portfolio-computer .project-card-grid{gap:20px}}
+@media(max-width:650px){.portfolio-computer .project-card-grid{max-width:340px;gap:26px}html[data-theme] .portfolio-computer .project-dialog-content{padding:0 6px 16px}html[data-theme] .portfolio-computer .project-cover span{font-size:18px}}
+
+/* Fit the complete monitor and its stand into desktop/tablet viewport height. */
+@media(min-width:651px){
+html[data-theme] .portfolio-section{padding-top:36px;padding-bottom:48px}
+.portfolio-section>.section-heading{margin-bottom:24px}
+.portfolio-computer{width:min(1120px,100%,calc((100svh - 230px)*4/3))}
+}
+
+@media(min-width:651px){html[data-theme] .portfolio-computer .project-browser-inline{container-type:size}.portfolio-computer .project-card-grid{max-width:clamp(340px,calc(160cqh - 262px),536px)}}
+
+/* Clear anchor targets below the floating navigation. */
+html{scroll-padding-top:90px}
+@media(max-width:650px){html{scroll-padding-top:110px}}
+/* Cover text is live HTML, so it remains readable independently of the picture size. */
+.project-cover-app{position:relative}
+.project-cover-copy{position:absolute;inset:18px 16px auto;z-index:2;pointer-events:none;color:#19375c;text-align:left}
+html[data-theme] .portfolio-computer .project-cover-copy h3{margin:0 0 8px;font:400 20px/1.1 Qanelas,Arial,sans-serif;letter-spacing:-.3px;color:#19375c}
+html[data-theme] .portfolio-computer .project-cover-copy p{margin:0;font:400 16px/1.2 Qanelas,Arial,sans-serif;color:#3e5b7c}
+html[data-theme=pixel] .portfolio-computer .project-cover-copy h3{font-family:monospace;font-size:20px;letter-spacing:-1px}
+html[data-theme=pixel] .portfolio-computer .project-cover-copy p{font-family:monospace;font-size:16px;letter-spacing:-.5px}
+html[data-theme] .portfolio-computer .project-cover span{font-size:18px;line-height:1.2;letter-spacing:.5px;padding:7px 10px}
+@media(min-width:651px){
+html[data-theme] .portfolio-computer .project-dialog-content{display:flex;flex-direction:column;overflow:hidden;padding:22px 24px 24px;min-height:0}
+html[data-theme] .portfolio-computer .project-dialog-heading{height:30px;flex-shrink:0;margin:0 0 6px}
+html[data-theme] .portfolio-computer .project-folder-tabs{flex-shrink:0;margin:0 0 14px;gap:8px}
+html[data-theme] .portfolio-computer .project-folder-tabs button{min-height:36px;padding:8px 11px}
+.portfolio-computer .project-card-grid{display:flex;justify-content:center;align-items:flex-start;flex:1;min-height:0;width:100%;max-width:536px;max-height:340px;gap:24px;margin:0 auto}
+.portfolio-computer .project-preview-card{height:100%;max-height:340px;min-height:0;aspect-ratio:4/5;max-width:calc((100% - 24px)/2);flex:0 1 auto}
+html[data-theme] .portfolio-computer .project-preview-card .project-cover{height:100%;width:100%;aspect-ratio:auto;min-height:0}
+}
+@media(max-width:650px){.project-cover-copy{inset:24px 22px auto}html[data-theme] .portfolio-computer .project-cover-copy h3{font-size:26px;margin-bottom:10px}html[data-theme] .portfolio-computer .project-cover-copy p{font-size:18px}}
+
+/* Shorter covers, with a clear project action below each real project. */
+html[data-theme] .portfolio-computer .project-preview-card{display:flex;flex-direction:column;gap:10px;border:0;outline:0;box-shadow:none;background:none;overflow:visible;container-type:inline-size}
+html[data-theme] .portfolio-computer .project-preview-card .project-cover{border:4px solid #e6d6c6;border-radius:20px;outline:1px dashed #b69a82;outline-offset:-4px;box-shadow:1px 3px 6px #72533b22;overflow:hidden}
+html[data-theme=pixel] .portfolio-computer .project-preview-card .project-cover{border:3px solid #695172;border-radius:0;outline:0;box-shadow:3px 3px #69517244}
+.project-phone-mockup{position:absolute;height:84%;width:auto;right:-2%;bottom:-18%;object-fit:contain;filter:drop-shadow(-3px 4px 5px #19314f22)}
+.project-cover-kit .project-cover-copy{color:#243d66}
+.project-card-action{flex-shrink:0;display:block;width:100%;min-height:44px;border:1.5px solid #a87c91;border-radius:12px;background:#e8c0d0;color:#49343b;font:400 16px/1.2 Qanelas,Arial,sans-serif;padding:10px 14px;text-align:center;cursor:pointer}
+.project-card-action:hover{background:#f0d4df;border-color:#80566b}.project-card-action:focus-visible{outline:2px solid #795575;outline-offset:3px}
+html[data-theme=pixel] .project-card-action{border:2px solid #594468;border-radius:0;background:#f38bb8;font-family:monospace;box-shadow:inset 2px 2px #ffd5e9,inset -2px -2px #b85b90}
+@media(min-width:651px){html[data-theme] .portfolio-computer .project-dialog-content{padding-top:14px}.portfolio-computer .project-card-grid{max-height:300px}html[data-theme] .portfolio-computer .project-preview-card{max-height:300px}html[data-theme] .portfolio-computer .project-preview-card .project-cover{height:auto;flex:1;min-height:0;aspect-ratio:auto}.portfolio-computer .project-placeholder .project-cover{flex:1}}
+@container(max-width:180px){.project-cover-copy{inset:12px 10px auto}.project-phone-mockup{height:65%;bottom:-27%;right:-6%}}
+@media(max-width:650px){html[data-theme] .portfolio-computer .project-preview-card{height:auto;aspect-ratio:auto}html[data-theme] .portfolio-computer .project-preview-card .project-cover{height:auto;aspect-ratio:4/5;flex:none}.project-card-action{font-size:18px}.project-phone-mockup{height:84%;bottom:-18%;right:-2%}}
+/* A real preview of supplied materials, outside the computer. */
+body.project-preview-open{overflow:hidden}
+.project-material-dialog{position:fixed;inset:0;width:min(1140px,calc(100% - 40px));height:min(880px,calc(100dvh - 40px));max-width:1140px;max-height:calc(100dvh - 40px);padding:0;margin:auto;border:2px solid #d5c6b5;border-radius:22px;background:#fff9ed;color:#594132;box-shadow:0 24px 80px #49372e55;overflow:hidden}
+.project-material-dialog[open]{display:flex;flex-direction:column}
+.project-material-dialog::backdrop{background:#40352d88;backdrop-filter:blur(8px)}
+.project-material-header{display:flex;gap:16px;align-items:center;padding:12px 16px 12px 22px;background:#e2c2d0;border-bottom:1px solid #cfa8b9;flex-shrink:0}
+.project-material-title{font:400 20px/1.2 Qanelas,Arial,sans-serif;flex:1;margin:0;color:#594132}
+.project-material-original{font:400 14px Qanelas,Arial,sans-serif;color:#65465c;text-underline-offset:3px}
+.project-material-close{display:grid;place-items:center;min-width:44px;height:44px;padding:0;border:1px solid #b78da0;border-radius:10px;background:#fff4f8;color:#65465c;font-size:28px;cursor:pointer}
+.project-material-body{overflow:auto;min-height:0;flex:1;padding:24px;background:#eef2f6}
+.project-material-image{display:block;width:auto;max-width:100%;height:auto;margin:0 auto}
+html[data-theme=pixel] .project-material-dialog{border-radius:0;border:3px solid #594468}
+html[data-theme=pixel] .project-material-header{background:#b89bdb;border-bottom:3px solid #594468}
+html[data-theme=pixel] .project-material-close{border-radius:0}
+html[data-theme=pixel] .project-material-title,html[data-theme=pixel] .project-material-original{font-family:monospace}
+@media(max-width:650px){.project-material-dialog{width:calc(100% - 16px);height:calc(100dvh - 16px);max-height:calc(100dvh - 16px);border-radius:14px}.project-material-header{padding:9px;gap:8px;flex-wrap:wrap}.project-material-title{font-size:18px}.project-material-original{font-size:12px}.project-material-body{padding:12px}.project-material-close{min-width:40px;height:40px}}
+
+/* Horizontal covers; graphics may crop, typography and actions remain visible. */
+@media(min-width:651px){
+.portfolio-computer .project-card-grid{max-height:232px}
+html[data-theme] .portfolio-computer .project-preview-card{width:calc((100% - 24px)/2);aspect-ratio:auto;max-height:232px;flex:1 1 0}
+html[data-theme] .portfolio-computer .project-preview-card .project-cover{aspect-ratio:3/2;max-height:66.667cqw;height:auto;flex:1}
+}
+.project-phone-mockup{height:120%;bottom:-45%;right:-3%}
+@container(max-width:180px){.project-phone-mockup{height:85%;bottom:-45%;right:-6%}}
+@media(max-width:650px){html[data-theme] .portfolio-computer .project-preview-card{height:auto;aspect-ratio:auto;width:100%;max-width:100%}html[data-theme] .portfolio-computer .project-preview-card .project-cover{aspect-ratio:3/2;height:auto;max-height:none;flex:none}.project-phone-mockup{height:120%;bottom:-45%;right:-3%}}
+
+/* Soft borderless pills belong only to the wool theme. */
+html[data-theme=knit] .portfolio-computer .project-card-action,
+html[data-theme=knit] .portfolio-computer .project-folder-tabs button{border:0;border-radius:999px;outline:none;box-shadow:none;background-image:none;text-shadow:none}
+html[data-theme=knit] .portfolio-computer .project-card-action{background:#e8c0d0;color:#49343b}
+html[data-theme=knit] .portfolio-computer .project-card-action:hover{background:#f0d4df}
+html[data-theme=knit] .portfolio-computer .project-folder-tabs button{background:#e7eddf;color:#493b30;padding-left:15px;padding-right:15px}
+html[data-theme=knit] .portfolio-computer .project-folder-tabs button[aria-selected=true]{border:0;border-radius:999px;outline:none;box-shadow:none;background:#e8c0d0;color:#422e35}
+html[data-theme=knit] .portfolio-computer .project-folder-tabs button:hover{background:#f1d7e2}
+html[data-theme=knit] .portfolio-computer .project-card-action:focus-visible,
+html[data-theme=knit] .portfolio-computer .project-folder-tabs button:focus-visible{outline:2px solid #795575;outline-offset:3px}
+
+/* Warm rose echoes the home-page wool stickers; covers have clean edges. */
+html[data-theme=knit] .portfolio-computer .project-card-action,
+html[data-theme=knit] .portfolio-computer .project-folder-tabs button[aria-selected=true]{background:#e4b0ba;color:#49343b}
+html[data-theme=knit] .portfolio-computer .project-card-action:hover,
+html[data-theme=knit] .portfolio-computer .project-folder-tabs button:hover{background:#edc3cb}
+html[data-theme=knit] .portfolio-computer .project-card-action:active{background:#dca0ae}
+html[data-theme=knit] .portfolio-computer .project-preview-card .project-cover{border:0;outline:0;box-shadow:0 2px 6px #72533b12}
+
+/* Two desktop pages keep four pet projects readable without screen scrolling. */
+.project-pagination{display:flex;align-items:center;justify-content:center;gap:8px;flex-shrink:0;margin-top:12px;min-height:36px}
+.project-pagination[hidden]{display:none!important}
+.project-pagination button{display:grid;place-items:center;min-width:36px;height:36px;padding:0 10px;border:0;border-radius:999px;background:#e7eddf;color:#493b30;font:16px Qanelas,Arial,sans-serif;cursor:pointer}
+.project-pagination button[aria-current=page]{background:#e4b0ba;color:#49343b}
+.project-pagination button:hover{background:#edc3cb}
+.project-pagination button:focus-visible{outline:2px solid #795575;outline-offset:3px}
+.pet-pagination-count{font:14px Qanelas,Arial,sans-serif;color:#796657;margin-left:6px}
+html[data-theme=pixel] .project-pagination button{border:2px solid #594468;border-radius:0;background:#eadce9;font-family:monospace;box-shadow:inset 2px 2px #fff8}
+html[data-theme=pixel] .project-pagination button[aria-current=page]{background:#f38bb8}
+html[data-theme=pixel] .pet-pagination-count{font-family:monospace}
+.project-placeholder-label{position:absolute;left:16px;right:12px;top:14px;font:400 20px/1.2 Qanelas,Arial,sans-serif;color:#493b30;text-align:left}
+html[data-theme=pixel] .project-placeholder-label{font-family:monospace;font-size:18px}
+html[data-theme] .portfolio-computer .project-placeholder .project-cover span{position:absolute;bottom:14px;left:16px;top:auto;transform:none;font-size:16px}
+@media(max-width:650px){.project-pagination{display:none!important}}
+
+/* Centre the project row in the available screen space below the tabs. */
+@media(min-width:651px){.portfolio-computer .project-card-grid{margin-top:auto;margin-bottom:auto}}
+
+/* Placeholder covers have no action footer: centre their visible cover in the row. */
+@media(min-width:651px){html[data-theme] .portfolio-computer .project-placeholder{justify-content:center}}
+
+/* Pet covers share the work-project composition and readable live typography. */
+.project-cover-mascot{position:absolute;width:69%;height:auto;right:-12%;bottom:-48%;filter:drop-shadow(0 3px 4px #26447522)}
+.project-cover-hedgehog .project-cover-copy{right:22%}
+html[data-theme] .portfolio-computer .project-cover-hedgehog .project-cover-copy p{max-width:90%;font-size:16px;line-height:1.2}
+@media(max-width:650px){.project-cover-mascot{width:67%;bottom:-48%}.project-cover-hedgehog .project-cover-copy{right:24%}}
+
+/* Keep the pet captions clear even on short laptop viewports. */
+.project-cover-mascot{width:62%;right:-10%;bottom:-65%}
+@media(min-width:651px){html[data-theme] .portfolio-computer .has-pet-pagination .project-dialog-content{padding-bottom:12px}.portfolio-computer .has-pet-pagination .project-dialog-heading{height:24px;min-height:24px;margin-bottom:2px}.portfolio-computer .has-pet-pagination .project-folder-tabs{margin-bottom:8px}.portfolio-computer .has-pet-pagination .project-pagination{margin-top:6px;min-height:32px}.portfolio-computer .has-pet-pagination .project-pagination button{height:32px;min-width:32px}}
+
+.project-cover-mascot{bottom:-40%}
+
+/* Monstera replaces the web-page fragment on the Roots Lab cover. */
+.project-cover-leaf{position:absolute;width:69%;height:auto;right:-10%;bottom:-55%;mix-blend-mode:multiply;transform:rotate(-12deg)}
+.project-cover-roots .project-cover-copy{right:12px}
+@media(max-width:650px){.project-cover-leaf{width:72%;right:-10%;bottom:-52%}}
+
+.project-cover-leaf{width:65%;bottom:-85%}
+@media(max-width:650px){.project-cover-leaf{width:65%;bottom:-85%}}
+
+/* Clear leaf composition and compact, accessible pagination dots. */
+.project-cover-leaf{width:65%;top:max(68px,36%);right:-7%;bottom:auto;transform:rotate(-18deg)}
+@media(max-width:650px){.project-cover-leaf{width:65%;top:max(68px,36%);right:-7%;bottom:auto}}
+html[data-theme] .portfolio-computer .project-pagination button{width:36px;height:36px;min-width:36px;padding:0;border:0;background:transparent;box-shadow:none;border-radius:999px;font-size:0}
+html[data-theme] .project-pagination button::after{content:'';display:block;width:9px;height:9px;border-radius:50%;background:#c9d1c3;transition:background .15s,transform .15s}
+html[data-theme] .project-pagination button[aria-current=page]::after{background:var(--portfolio-pink);transform:scale(1.25)}
+html[data-theme] .project-pagination button:hover::after{background:var(--portfolio-pink)}
+html[data-theme=pixel] .project-pagination button::after{border-radius:0}
+/* One rose hue, drawn from the mascot trousers, throughout the interface. */
+:root{--portfolio-pink:#df91ad;--portfolio-pink-hover:#e9a7bf;--pink:#df91ad}
+html[data-theme] .portfolio-computer .project-card-action,
+html[data-theme] .portfolio-computer .project-folder-tabs button[aria-selected=true]{background:var(--portfolio-pink)}
+html[data-theme] .portfolio-computer .project-card-action:hover,
+html[data-theme] .portfolio-computer .project-folder-tabs button:hover{background:var(--portfolio-pink-hover)}
+html[data-theme=knit] .education-card:first-child{background:#df91ad;border-color:#efc2d3}
+html[data-theme=knit] .spark-two{color:var(--portfolio-pink)}
+.project-material-header{background:#df91ad}
+
+/* Inactive folder tabs echo the fresh green of the Roots Lab cover. */
+html[data-theme=knit] .portfolio-computer .project-folder-tabs button[aria-selected=false]{background:#e2edc1;color:#493b30}
+html[data-theme=knit] .portfolio-computer .project-folder-tabs button[aria-selected=false]:hover{background:#d9e8b3}
+html[data-theme=knit] .project-pagination button:not([aria-current=page])::after{background:#d9e8b3}
+
+/* Tighter pagination with breathing room above the screen bezel. */
+.portfolio-computer .project-pagination{gap:0}
+html[data-theme] .portfolio-computer .project-pagination button{width:26px;min-width:26px}
+@media(min-width:651px){html[data-theme] .portfolio-computer .has-pet-pagination .project-dialog-content{padding-bottom:28px}}
+
+/* A richer green keeps the inactive folder tabs distinct. */
+html[data-theme=knit] .portfolio-computer .project-folder-tabs button[aria-selected=false]{background:#c1d887;color:#39422b}
+html[data-theme=knit] .portfolio-computer .project-folder-tabs button[aria-selected=false]:hover{background:#b3cd73}
+html[data-theme=knit] .project-pagination button:not([aria-current=page])::after{background:#b3cd73}
+
+html[data-theme=pixel] .portfolio-computer .portfolio-computer-art[data-theme-art=pixel]{image-rendering:auto}
+
+/* The photographic bezel defines the screen shape; extend the live layer beneath it. */
+@media(min-width:651px){html[data-theme=pixel] .portfolio-computer .project-browser-inline,html[data-theme=pixel] .portfolio-computer .computer-screen-backplate{left:17%;top:11.7%;width:66.5%;height:63.5%;border-radius:0!important;border:0!important;box-shadow:none!important}}
+
+/* Standalone contact lettering, with no card containers. */
+html[data-theme] .contacts-section .contact-card{background:none;border:0;border-radius:0;box-shadow:none;padding:0;text-align:center}
+.contacts-section .contact-grid{gap:36px;align-items:center}
+.contacts-section .contact-value,.contacts-section .contact-card small{display:none}
+html[data-theme=knit] .contacts-section .contact-card h3{display:block;width:100%;aspect-ratio:3/1;margin:0;font-size:0;color:transparent;background-image:url('assets/contact-labels-fuzzy.webp');background-repeat:no-repeat;background-size:100% 300%;background-position:center top}
+html[data-theme=knit] .contacts-section .contact-card:nth-child(2) h3{background-position:center center}
+html[data-theme=knit] .contacts-section .contact-card:nth-child(3) h3{background-position:center bottom}
+html[data-theme=pixel] .contacts-section .contact-card h3{color:#80556f;margin:18px 0;font:700 26px monospace;text-shadow:2px 2px #df91ad66}
+@media(max-width:650px){.contacts-section .contact-grid{gap:12px;max-width:320px}.contacts-section .section-heading{margin-bottom:20px}}
+
+/* Plush section headings; individual contact methods remain ordinary text. */
+html[data-theme=knit] .contacts-section .contact-card h3{background:none;color:#49382f;font:400 28px/1.3 Qanelas,Arial,sans-serif;aspect-ratio:auto;width:auto;margin:12px 0}
+html[data-theme=knit] #projects-title,html[data-theme=knit] #contacts-title{font-size:0;color:transparent;display:block;margin:0 auto;width:min(560px,100%);height:100px;background:url('assets/heading-portfolio-fuzzy.webp') center/contain no-repeat}
+html[data-theme=knit] #contacts-title{width:min(360px,100%);height:90px;background-image:url('assets/heading-contacts-fuzzy.webp')}
+@media(max-width:650px){html[data-theme=knit] #projects-title{height:70px}html[data-theme=knit] #contacts-title{height:65px}html[data-theme=knit] .contacts-section .contact-card h3{font-size:26px}}
+
+.contact-telegram-link{display:inline-block;margin-top:8px;color:#795065;text-decoration:underline;text-underline-offset:4px;font:400 18px/1.5 Qanelas,Arial,sans-serif;overflow-wrap:anywhere}
+.contact-telegram-link:hover{color:#a24f76}
+.contact-telegram-link:focus-visible{outline:2px solid #a24f76;outline-offset:5px;border-radius:3px}
+html[data-theme=pixel] .contact-telegram-link{font-family:monospace;font-size:16px}
+
+/* Copyable contact values retain ordinary, selectable text. */
+.contact-copy{display:inline-flex;align-items:center;justify-content:center;gap:8px;max-width:100%;margin-top:8px;padding:3px 0;border:0;background:none;color:#795065;font:400 18px/1.5 Qanelas,Arial,sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer;user-select:text;overflow-wrap:anywhere}
+.contact-copy svg{width:16px;height:16px;flex-shrink:0;opacity:.65}
+.contact-copy:hover{color:#a24f76}.contact-copy:focus-visible{outline:2px solid #a24f76;outline-offset:5px;border-radius:3px}
+.contact-copy-feedback{display:block;min-height:22px;margin-top:5px;color:#795065;font:400 13px/1.5 Qanelas,Arial,sans-serif}
+html[data-theme=pixel] .contact-copy,html[data-theme=pixel] .contact-copy-feedback{font-family:monospace}
+html[data-theme=pixel] .contact-copy{font-size:16px}
+.contacts-section .contact-grid{align-items:start}
+
+/* Restore the original handwritten section headings. */
+html[data-theme=knit] #projects-title,html[data-theme=knit] #contacts-title{background:none;color:#49382f;font:400 50px/1.15 Kosko,Georgia,serif;width:auto;height:auto;margin:0 auto}
+@media(max-width:650px){html[data-theme=knit] #projects-title,html[data-theme=knit] #contacts-title{height:auto;font-size:36px}}
+
+/* Keep every contact value on one line, including the copy icon. */
+.contacts-section .contact-telegram-link,.contacts-section .contact-copy,.contacts-section .contact-copy span{white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.contacts-section .contact-grid{grid-template-columns:1.15fr 1.2fr 1fr;gap:24px}
+html[data-theme=pixel] .contacts-section .contact-telegram-link,html[data-theme=pixel] .contacts-section .contact-copy{font-size:15px}
+@media(max-width:850px){.contacts-section .contact-grid{grid-template-columns:1fr;gap:20px;max-width:380px}}
+
+/* Each contact has its own wool or pixel dinosaur. */
+.contacts-section .contact-dinosaur{display:block;width:128px;height:128px;object-fit:contain;margin:0 auto 18px;pointer-events:none}
+html[data-theme=pixel] .contacts-section .contact-dinosaur{width:112px;height:128px;image-rendering:pixelated}
+@media(max-width:850px){.contacts-section .contact-grid{gap:36px}.contacts-section .contact-dinosaur{width:116px;height:116px;margin-bottom:12px}}
+
+/* Smaller contact companions with a brief, gentle hover wiggle. */
+.contacts-section .contact-dinosaur{width:88px;height:88px;margin-bottom:14px;transform-origin:50% 90%}
+html[data-theme=pixel] .contacts-section .contact-dinosaur{width:88px;height:88px}
+@media(max-width:850px){.contacts-section .contact-dinosaur{width:80px;height:80px}html[data-theme=pixel] .contacts-section .contact-dinosaur{width:80px;height:80px}}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.contact-card:hover .contact-dinosaur,.contact-card:focus-within .contact-dinosaur{animation:contact-dino-wiggle .7s ease-in-out 1}}
+@keyframes contact-dino-wiggle{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-3px) rotate(-5deg)}55%{transform:translateY(-2px) rotate(5deg)}80%{transform:translateY(-1px) rotate(-2deg)}}
+
+.portfolio-computer a.project-card-action{text-decoration:none;box-sizing:border-box}
+
+/* A single work project occupies the left position of the project row. */
+@media(min-width:651px){.portfolio-computer .project-card-grid:has(>.project-preview-card:only-child){justify-content:flex-start;margin-left:0;margin-right:auto}}
+
+@media(min-width:651px){.portfolio-computer .project-card-grid:has(>.project-preview-card:only-child){margin-left:24px;width:calc(100% - 24px)}}
+
+@media(min-width:651px){.portfolio-computer .project-card-grid:has(>.project-preview-card:only-child){transform:translateY(-16px)}}
+
+/* Tablet screens need the full gap below tabs; reserve the raised position for desktop. */
+@media(min-width:651px) and (max-width:1100px){
+ .portfolio-computer .project-card-grid:has(>.project-preview-card:only-child){transform:none}
+ html[data-theme] .portfolio-computer .project-folder-tabs{margin-bottom:20px}
+}
+
+/* Flow the Roots Lab illustration after its text, so wrapped captions stay clear. */
+html[data-theme] .portfolio-computer .project-cover-roots{display:flex!important;flex-direction:column;align-items:stretch}
+.project-cover-roots>.project-cover-image{position:absolute;inset:0;z-index:0}
+html[data-theme] .portfolio-computer .project-cover-roots .project-cover-copy{position:relative;inset:auto;order:0;flex:none;padding:18px 16px 0;margin:0;z-index:2}
+html[data-theme] .portfolio-computer .project-cover-roots .project-cover-leaf{position:relative;inset:auto;order:1;flex:none;align-self:flex-end;width:65%;height:auto;margin:12px -8% 0 0;transform:rotate(-8deg);z-index:1}
+@container(max-width:180px){html[data-theme] .portfolio-computer .project-cover-roots .project-cover-copy{padding:12px 10px 0}}
+@media(max-width:650px){html[data-theme] .portfolio-computer .project-cover-roots .project-cover-copy{padding:24px 22px 0}}
+
+/* Keep navigation readable in every theme and responsive layout. */
+html[data-theme] .floating-controls .site-nav,html[data-theme] .floating-controls .site-nav a,html[data-theme] .floating-controls .theme-switch button{font-size:16px!important;line-height:1.35}
+
+/* Match the space before Contacts to the mascot-to-portfolio heading gap.
+   Avoid stacking the outgoing section padding with the incoming one. */
+html[data-theme] .portfolio-section{padding-bottom:0}
+html[data-theme] .contacts-section{padding-top:51px}
+@media(max-width:650px){html[data-theme] .contacts-section{padding-top:54px}}
+
+/* Small interface text has a readable 16 px floor on the main page. */
+html[data-theme] .portfolio-computer .project-folder-tabs button,
+html[data-theme] .site-page .page-end,
+html[data-theme] .site-page .contact-copy-feedback,
+html[data-theme] .portfolio-computer .project-card-info p{font-size:16px}
+html[data-theme=pixel] .contacts-section .contact-telegram-link,
+html[data-theme=pixel] .contacts-section .contact-copy{font-size:16px}
+@media(max-width:900px){html[data-theme] .hero .profession{font-size:16px}}
+
+@media(max-width:600px){html[data-theme=pixel] .hero .intro h1,html[data-theme=pixel] .hero .folder-caption{font-size:16px}}
+
+/* Visible caption explains that these options change the site theme. */
+html[data-theme] .floating-controls .theme-switch{display:grid;grid-template-columns:repeat(2,auto);gap:2px}
+.theme-switch-title{grid-column:1/-1;text-align:center;font-size:16px;line-height:1.25;color:#746158;margin:0 6px 2px}
+html[data-theme=pixel] .theme-switch-title{font-family:monospace}
+
+@media(min-width:601px){html[data-theme] .floating-controls .theme-switch{grid-template-columns:repeat(3,auto);align-items:center}.floating-controls .theme-switch-title{grid-column:auto;margin:0 6px 0 0}}
+
+/* Keep appearance controls independent from the section navigation. */
+html[data-theme] .main-theme-switch{position:fixed;top:78px;right:20px;left:auto;transform:none;z-index:60;display:grid;grid-template-columns:repeat(2,auto);gap:2px;padding:8px;border:1px solid #ffffffd9;border-radius:32px;background:rgba(255,251,247,.8);backdrop-filter:blur(20px) saturate(125%);-webkit-backdrop-filter:blur(20px) saturate(125%);box-shadow:inset 0 1px 0 #fff,0 6px 24px #59423515;transition:top .18s ease}
+html[data-theme] .main-theme-switch button{font-size:16px;line-height:1.35;min-height:36px;padding:7px 10px}
+.main-theme-switch .theme-switch-title{grid-column:1/-1;margin:0 6px 2px}
+body.controls-scrolled .main-theme-switch{top:14px}
+html[data-theme=pixel] .main-theme-switch{border:2px solid #76675f;border-radius:0;background:#eee8ddf2;box-shadow:3px 3px #76675f44;backdrop-filter:none;-webkit-backdrop-filter:none}
+html[data-theme] .floating-controls{flex-direction:row}
+@media(max-width:850px){html[data-theme] .main-theme-switch{top:auto;bottom:16px;right:16px;padding:6px;border-radius:28px}.contacts-section .page-end{padding-bottom:90px}html[data-theme=pixel] .main-theme-switch{border-radius:0}}
+@media(prefers-reduced-motion:reduce){html[data-theme] .main-theme-switch{transition:none}}
+
+/* Phone navigation stays together at the bottom, in two distinct controls. */
+@media(max-width:600px){
+ html[data-theme] .floating-controls,html[data-theme] body.controls-scrolled .floating-controls{top:auto;bottom:calc(106px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);padding:8px 16px}
+ html[data-theme] .main-theme-switch{bottom:calc(16px + env(safe-area-inset-bottom));right:auto;left:50%;transform:translateX(-50%)}
+ .contacts-section .page-end{padding-bottom:150px}
+}
+
+/* The mobile menu moved down, so the hero no longer needs its former top reserve. */
+@media(max-width:600px){html[data-theme] .hero .intro{top:76px}html[data-theme] .hero{height:calc(100svh - 104px);min-height:716px}}
+
+/* Folder chips share the same left guide as the project row. */
+@media(min-width:651px){
+ html[data-theme] .portfolio-computer .project-folder-tabs{width:100%;max-width:536px;margin-left:auto;margin-right:auto;box-sizing:border-box}
+ html[data-theme] .portfolio-computer .project-dialog-content:has(.project-card-grid>.project-preview-card:only-child) .project-folder-tabs{margin-left:24px;margin-right:0;width:calc(100% - 24px)}
+}
+@media(max-width:650px){html[data-theme] .portfolio-computer .project-folder-tabs{width:100%;max-width:340px;margin-left:auto;margin-right:auto;box-sizing:border-box}}
+
+/* Lower yarn contrast and soften fine fibres at the displayed monitor size. */
+html[data-theme=knit] .portfolio-computer .portfolio-computer-art[data-theme-art=knit]{filter:contrast(.88) brightness(1.045) saturate(.94) blur(.28px)}
+
+/* Approved cream monitor with a narrow knitted rose trim. */
+html[data-theme=knit] .portfolio-computer .portfolio-computer-art[data-theme-art=knit]{filter:none}
+@media(min-width:651px){
+ html[data-theme=knit] .portfolio-computer{aspect-ratio:1.22;width:min(1120px,100%,calc((100svh - 230px)*1.22))}
+ html[data-theme=knit] .portfolio-computer .project-browser-inline,html[data-theme=knit] .portfolio-computer .computer-screen-backplate{left:15.8%;top:10.92%;width:67.8%;height:58.44%;border-radius:0;border:0;box-shadow:none}
+ html[data-theme=knit] .portfolio-computer .computer-screen-backplate{background:#fff9eb}
+}
+
+/* Felt with quiet stitching, without characters, for the knit theme only. */
+html[data-theme=knit] .portfolio-computer .title-dragon-runner{display:none!important}
+html[data-theme=knit] .contacts-section .contact-icon{display:block;width:88px;height:88px;object-fit:contain;margin:0 auto 14px;pointer-events:none}
+@media(min-width:651px){
+ html[data-theme=knit] .portfolio-computer{aspect-ratio:1.12;width:min(1120px,100%,calc((100svh - 230px)*1.12))}
+ html[data-theme=knit] .portfolio-computer .portfolio-computer-art[data-theme-art=knit]{left:-15.75%;filter:none}
+ html[data-theme=knit] .portfolio-computer .project-browser-inline,html[data-theme=knit] .portfolio-computer .computer-screen-backplate{left:12.5%;top:11.5%;width:75%;height:56%;border-radius:0;border:0;box-shadow:none}
+}
+@media(max-width:850px){html[data-theme=knit] .contacts-section .contact-icon{width:80px;height:80px}}
+
+html[data-theme=knit] .hero .spark img{display:block;width:1em;height:1em;object-fit:contain;image-rendering:auto}
+
+/* Small purposeful movements on contact interaction, with reduced-motion support. */
+html[data-theme=knit] .contacts-section .contact-icon{transform-origin:50% 70%;will-change:auto}
+@media(prefers-reduced-motion:no-preference){
+ .contact-card:nth-child(1):is(:hover,:focus-within,:active) .contact-icon{animation:contact-plane-lift .85s ease-in-out 1}
+ .contact-card:nth-child(2):is(:hover,:focus-within,:active) .contact-icon{animation:contact-envelope-rock .7s ease-in-out 1}
+ .contact-card:nth-child(3):is(:hover,:focus-within,:active) .contact-icon{animation:contact-phone-ring .6s ease-in-out 2}
+}
+@keyframes contact-plane-lift{0%,100%{transform:translate(0,0) rotate(0)}40%{transform:translate(5px,-7px) rotate(-6deg)}70%{transform:translate(2px,-3px) rotate(-2deg)}}
+@keyframes contact-envelope-rock{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-3px) rotate(-4deg)}60%{transform:translateY(-3px) rotate(4deg)}}
+@keyframes contact-phone-ring{0%,100%{transform:rotate(0)}20%,60%{transform:rotate(-7deg)}40%,80%{transform:rotate(7deg)}}
+@media(prefers-reduced-motion:reduce){.contacts-section .contact-icon{animation:none!important;transition:none!important}}
+
+/* Reserve space for the small garment label outside the monitor seam. */
+@media(min-width:651px){html[data-theme=knit] .portfolio-computer{overflow:visible;width:min(1120px,calc(100% - 24px),calc((100svh - 230px)*1.12))}}
+
+/* Fit the entire illustrated silhouette and tag inside the monitor canvas. */
+@media(min-width:651px){
+ html[data-theme=knit] .portfolio-computer{overflow:hidden;aspect-ratio:1.24;width:min(1120px,100%,calc((100svh - 230px)*1.24))}
+ html[data-theme=knit] .portfolio-computer .portfolio-computer-art[data-theme-art=knit]{width:120%;left:-10%;height:auto}
+ html[data-theme=knit] .portfolio-computer .project-browser-inline,html[data-theme=knit] .portfolio-computer .computer-screen-backplate{left:15.425%;top:11.46%;width:67.5%;height:55.8%}
+}
+
+/* Explicit page numbers replace the small pagination dots. */
+html[data-theme] .portfolio-computer .project-pagination{gap:6px;min-height:36px}
+html[data-theme] .portfolio-computer .project-pagination button{display:grid;place-items:center;width:32px;min-width:32px;height:32px;padding:0;border:1px solid #c4cfaa;border-radius:50%;background:#e5edce;color:#493b30;box-shadow:none;font-size:16px;line-height:1;font-weight:500;cursor:pointer}
+html[data-theme] .portfolio-computer .project-pagination button::after{display:none;content:none}
+html[data-theme] .portfolio-computer .project-pagination button[aria-current=page]{background:#df91ad;border-color:#ca7f9d;color:#49343b;font-weight:700}
+html[data-theme] .portfolio-computer .project-pagination button:hover{border-color:#a96b87;box-shadow:0 0 0 2px #df91ad33}
+html[data-theme=pixel] .portfolio-computer .project-pagination button{border:2px solid #6f5575;border-radius:0;font-family:monospace}
+
+/* Reclaim the retired runner space; numbered controls must not squeeze covers. */
+html[data-theme=knit] .portfolio-computer .project-dialog-heading{display:none}
+@media(min-width:651px) and (max-width:850px){
+ html[data-theme=knit] .portfolio-computer .has-pet-pagination .project-dialog-content{padding-bottom:12px}
+ html[data-theme=knit] .portfolio-computer .has-pet-pagination .project-folder-tabs{margin-bottom:12px}
+ html[data-theme=knit] .portfolio-computer .project-pagination{min-height:32px}
+}
+
+/* Both folders start the project row at the same distance below their chips. */
+html[data-theme] .portfolio-computer .project-browser-inline .project-dialog-content .project-folder-tabs{margin-bottom:12px}
+html[data-theme] .portfolio-computer .project-browser-inline .project-dialog-content .project-card-grid{margin-top:0;margin-bottom:auto;transform:none}
+html[data-theme] .portfolio-computer .project-browser-inline .project-dialog-content .project-card-grid:has(>.project-preview-card:only-child){margin-top:0;transform:none}
+
+/* Directional controls flank the numbered project pages. */
+html[data-theme] .portfolio-computer .project-pagination .project-page-arrow{background:transparent;border-color:transparent;color:#795565}
+.project-page-arrow svg{display:block;width:18px;height:18px;pointer-events:none}
+html[data-theme] .portfolio-computer .project-pagination .project-page-arrow:disabled{opacity:.3;cursor:default;box-shadow:none}
+html[data-theme] .portfolio-computer .project-pagination .project-page-arrow:disabled:hover{border-color:transparent;background:transparent;box-shadow:none}
+
+/* Lower the complete project content evenly, keeping the shared 12 px gap. */
+@media(min-width:651px){html[data-theme] .portfolio-computer .project-browser-inline .project-dialog-content{position:relative;top:8px}}
+
+/* Knit projects are standalone cards; hardware remains exclusive to pixel mode. */
+html[data-theme=knit] .portfolio-computer>.portfolio-computer-art,html[data-theme=knit] .portfolio-computer>.computer-screen-backplate{display:none!important}
+@media(min-width:651px){
+ html[data-theme=knit] .portfolio-computer{width:min(780px,100%);aspect-ratio:auto;overflow:visible}
+ html[data-theme=knit] .portfolio-computer .project-browser-inline{position:relative;inset:auto;left:auto;top:auto;width:100%;height:auto;min-height:0;max-height:none;overflow:visible;margin:0;padding:0;border:0;border-radius:0;box-shadow:none;background:none;clip-path:none}
+ html[data-theme=knit] .portfolio-computer .project-browser-inline .project-dialog-content{display:block;position:static;inset:auto;top:auto;padding:0;overflow:visible;height:auto;min-height:0;flex:none}
+ html[data-theme=knit] .portfolio-computer .project-browser-inline .project-dialog-content .project-folder-tabs{width:100%;max-width:none;margin:0 0 12px}
+ html[data-theme=knit] .portfolio-computer .project-browser-inline .project-dialog-content .project-card-grid,html[data-theme=knit] .portfolio-computer .project-browser-inline .project-dialog-content .project-card-grid:has(>.project-preview-card:only-child){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;width:100%;max-width:none;height:auto;max-height:none;min-height:0;margin:0;flex:none;transform:none}
+ html[data-theme=knit] .portfolio-computer .project-card-grid>.project-preview-card{width:100%;height:auto;min-height:0;max-height:none;flex:none}
+ html[data-theme=knit] .portfolio-computer .project-preview-card>.project-cover{width:100%;height:auto;min-height:0;max-height:none;flex:none;aspect-ratio:3/2}
+ html[data-theme=knit] .portfolio-computer .project-pagination{margin-top:20px}
+}
+
+@media(min-width:651px){
+ html[data-theme=knit] .portfolio-computer .project-browser-inline{container-type:normal;display:block}
+ html[data-theme=knit] .portfolio-computer .project-browser-inline .project-dialog-content{background:none!important}
+ html[data-theme=knit] .portfolio-computer .project-card-grid>.project-preview-card{max-width:none}
+}
+
+/* Larger standalone portfolio cards and exact covers copied from the original project. */
+html[data-theme] .portfolio-computer .project-cover-editorial-source>.project-cover-image{width:100%;height:100%;object-fit:contain;background:#faf7f1}
+html[data-theme=knit] .portfolio-computer .project-cover-editorial-source{aspect-ratio:4/3}
+@media(min-width:651px){html[data-theme=knit] .portfolio-computer{width:min(960px,100%)}html[data-theme=knit] .portfolio-computer .project-card-grid{gap:28px}}
+@media(max-width:650px){html[data-theme=knit] .portfolio-computer .project-card-grid{width:100%;max-width:none}html[data-theme=knit] .portfolio-computer .project-preview-card{width:100%;max-width:none}}
+@media(min-width:1000px){html[data-theme=pixel] .portfolio-computer .project-card-grid{max-width:640px}}
+
+/* Fill the imported editorial covers without cream letterboxing. */
+html[data-theme=knit] .portfolio-computer .project-preview-card>.project-cover-editorial-source{aspect-ratio:4/3;background:none;border:0;box-shadow:none}
+html[data-theme=knit] .portfolio-computer .project-cover-editorial-source>.project-cover-image{object-fit:cover;background:none}
+/* Pixel companions follow the existing dashed hero contour, then return to their folders. */
+.pixel-orbit-dino{position:absolute;left:0;top:0;z-index:2;display:block;object-fit:contain;image-rendering:pixelated;pointer-events:none;will-change:transform}
+@media(prefers-reduced-motion:reduce){.pixel-orbit-dino{display:none!important}}
+
+/* App case scope is readable below its cover, independently of image detail. */
+.project-card-details{margin:0;color:#6b5962;font:400 16px/1.35 Qanelas,Arial,sans-serif}
+html[data-theme=pixel] .project-card-details{font-family:monospace}
+
+/* Project scope is part of the live cover lettering. */
+html[data-theme] .portfolio-computer .project-cover-copy .project-card-details{margin:8px 0 0;max-width:100%;font-size:16px;line-height:1.2;color:#294c6c}
+.project-cover-with-details{container-type:inline-size}
+@container(max-width:220px){
+ html[data-theme] .portfolio-computer .project-cover-with-details .project-cover-copy{inset:10px 10px auto}
+ html[data-theme] .portfolio-computer .project-cover-with-details .project-cover-copy h3{font-size:16px;line-height:1.05;margin-bottom:4px}
+ html[data-theme] .portfolio-computer .project-cover-with-details .project-cover-copy p{font-size:16px;line-height:1.1;max-width:100%}
+ html[data-theme] .portfolio-computer .project-cover-with-details .project-cover-copy .project-card-details{margin-top:4px}
+}
+
+/* Long cover copy remains readable inside the narrow pixel monitor. */
+html[data-theme] .portfolio-computer .project-cover-roots .project-cover-copy p{font-size:16px;line-height:1.2;overflow-wrap:normal}
+@media(min-width:651px) and (max-width:900px){
+ html[data-theme=pixel] .portfolio-computer .project-dialog-content:has(.project-cover-roots){overflow-y:auto;overscroll-behavior:contain}
+ html[data-theme=pixel] .portfolio-computer .project-dialog-content:has(.project-cover-roots) .project-card-grid{flex:0 0 auto;height:auto;max-height:none;align-items:stretch}
+ html[data-theme=pixel] .portfolio-computer .project-dialog-content:has(.project-cover-roots) .project-preview-card{height:auto;max-height:none;min-height:274px}
+ html[data-theme=pixel] .portfolio-computer .project-dialog-content:has(.project-cover-roots) .project-cover{height:auto;max-height:none;min-height:220px;flex:1}
+ html[data-theme=pixel] .portfolio-computer .project-cover-roots .project-cover-copy{padding:10px 10px 0}
+ html[data-theme=pixel] .portfolio-computer .project-cover-roots .project-cover-copy h3{font-size:16px;line-height:1.1;margin-bottom:4px}
+}
+
+/* Let the portrait follow the actual mobile text height in either theme. */
+@media(max-width:600px){
+ html[data-theme] .hero{height:auto;min-height:0;padding-bottom:10px}
+ html[data-theme] .hero .intro{position:relative;top:auto;margin:76px auto 0}
+ html[data-theme] .hero .portrait{position:relative;left:auto;bottom:auto;top:auto;transform:none;margin:32px auto 0}
+}
+/* The chips and covers share the same left edge on phones. */
+@media(max-width:650px){html[data-theme=knit] .portfolio-computer .project-browser-inline .project-dialog-content .project-folder-tabs{width:100%;max-width:none;margin-left:0;margin-right:0}}
+/* Fresher lime accents, with dark text retained for contrast. */
+html[data-theme=knit] .portfolio-computer .project-folder-tabs button[aria-selected=false]{background:#b4d65d;color:#35431e}
+html[data-theme=knit] .portfolio-computer .project-folder-tabs button[aria-selected=false]:hover{background:#a5c94b}
+html[data-theme] .portfolio-computer .project-pagination button[data-pet-page]:not([aria-current=page]){background:#d7e9a1;border-color:#aecb67}

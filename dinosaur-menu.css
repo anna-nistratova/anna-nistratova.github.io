@@ -1,0 +1,19 @@
+
+/* Alternate pixel folders; Pokemon are separate from the stationary folder flap. */
+.dino-home .menu-item{width:230px;height:220px;transform:rotate(0);filter:drop-shadow(2px 3px 0 #392a2620);transition:filter .2s}
+.dino-home .menu-item:hover,.dino-home .menu-item:active{transform:none;filter:drop-shadow(2px 5px 0 #392a2626)}
+.pixel-folder{position:absolute;inset:24% 4% 12%;width:92%;height:64%;overflow:visible;image-rendering:pixelated;z-index:2;pointer-events:none}
+.dinosaur-sprite{position:absolute;z-index:1;left:calc(50% - 72px);top:-5%;width:144px;height:144px;image-rendering:pixelated;pointer-events:none;transform-origin:50% 100%}
+.folder-caption{position:absolute;left:5%;right:5%;top:80%;font-family:Qanelas,Arial,sans-serif;font-size:23px;line-height:1.2;color:#493b34;text-align:center;pointer-events:none}
+.dino-home .projects{left:calc(50% - 490px);top:45%}.dino-home .education{right:calc(50% - 470px);top:38%}.dino-home .contacts{right:calc(50% - 480px);top:68%}
+.dino-home .menu-item:hover .dinosaur-sprite,.dino-home .menu-item:focus-visible .dinosaur-sprite{animation:dino-hop .65s cubic-bezier(.25,.5,.5,1) infinite}
+@keyframes dino-hop{0%,100%{transform:translateY(0)}12%{transform:translateY(2px) scaleY(.95)}43%{transform:translateY(-28px)}67%{transform:translateY(-16px)}85%{transform:translateY(0) scaleY(.96)}}
+.variant-chip{position:absolute;top:82px;right:4.5%;z-index:6;font-size:12px;color:#8f6c7f;text-decoration:none;border-bottom:1px dotted #b397a6;padding-bottom:3px}
+@media(max-width:1100px){.dino-home .projects{left:2%}.dino-home .education,.dino-home .contacts{right:2%}.dino-home .menu-item{width:200px;height:190px}.folder-caption{font-size:21px}.dinosaur-sprite{width:128px;height:128px;left:calc(50% - 64px)}}
+@media(max-width:600px){.dino-home .menu-item{width:142px;height:145px}.dino-home .projects{left:1%;top:51%}.dino-home .education{right:1%;top:33%}.dino-home .contacts{right:1%;top:68%}.dinosaur-sprite{width:96px;height:96px;left:calc(50% - 48px);top:-6%}.folder-caption{font-size:16px;top:80%}.variant-chip{top:68px;right:24px;font-size:10px}}
+@media(prefers-reduced-motion:reduce){.dino-home .menu-item:hover .dinosaur-sprite,.dino-home .menu-item:focus-visible .dinosaur-sprite{animation:none;transform:translateY(-6px)}}
+
+.dinosaur-sprite{width:112px;height:112px;left:calc(50% - 56px);top:0;filter:drop-shadow(2px 3px 0 #392a2620)}
+@media(max-width:1100px){.dinosaur-sprite{width:100px;height:100px;left:calc(50% - 50px)}}@media(max-width:600px){.dinosaur-sprite{width:76px;height:76px;left:calc(50% - 38px)}}
+
+.dino-home .folder-caption{top:92%}
