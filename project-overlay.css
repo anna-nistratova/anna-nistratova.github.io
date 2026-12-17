@@ -731,3 +731,11 @@ html[data-theme] .portfolio-computer .project-pagination button[data-pet-page]:n
 }
 @media(min-width:1000px){html[data-theme=pixel] .portfolio-computer .project-browser-inline .project-dialog-content{--project-row-width:640px}}
 @media(max-width:650px){html[data-theme=pixel] .portfolio-computer .project-browser-inline .project-dialog-content .project-folder-tabs{width:100%;max-width:340px;margin-left:auto;margin-right:auto;justify-content:flex-start}}
+
+/* Let a wrapped mobile wordmark set the header height before the introduction. */
+@media(max-width:600px){
+ html[data-theme] .hero .topbar{position:relative;inset:auto;top:auto;left:auto;right:auto;margin:0 24px;padding-top:24px}
+ html[data-theme] .hero .intro{margin:32px auto 0}
+ html[data-theme] .hero .intro h1{margin-top:0}
+ html[data-theme] .hero .intro .design-belief{margin-top:28px}
+}
