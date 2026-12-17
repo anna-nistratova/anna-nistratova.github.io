@@ -1,0 +1,74 @@
+:root{--case-knit-cursor:url("data:image/png;base64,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") 3 3}
+
+/* A quiet portfolio frame; the case's own colours and mockups stay intact. */
+html{scroll-padding-top:110px}
+.app-case-page .app-header{position:sticky;top:14px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:16px;width:calc(100% - 40px);max-width:1220px;margin:14px auto;padding:8px 12px;border:1px solid #ffffffd9;border-radius:32px;background:rgba(255,251,247,.7);backdrop-filter:blur(20px) saturate(125%);-webkit-backdrop-filter:blur(20px) saturate(125%);box-shadow:inset 0 1px 0 #fff,0 6px 24px #59423515;z-index:40}
+.app-case-page .app-header .home{display:flex;align-items:center;gap:8px;padding:4px 10px 4px 3px;border:0;border-radius:24px;background:transparent;color:#59453e;box-shadow:none;backdrop-filter:none;font-size:16px!important;text-decoration:none}
+.app-case-page .case-home-dino{display:block;width:36px;height:36px;object-fit:contain;transform-origin:center bottom}
+.app-case-page .app-header nav{margin:0;gap:20px;min-width:0;overflow-x:auto;flex-wrap:nowrap;justify-content:flex-start;scrollbar-width:none}
+.app-case-page .app-header nav a{font-size:16px!important;color:#6a5850;text-decoration:none;padding:9px 0;border-bottom:2px solid transparent}
+.app-case-page .app-header nav a:hover,.app-case-page .app-header nav a[aria-current=location]{color:#a65578;border-bottom-color:#df91ad}
+.case-theme-switch{display:flex;gap:3px;padding-left:12px;border-left:1px solid #d8cbc1}
+.case-theme-switch button{display:flex;align-items:center;gap:5px;border:0;border-radius:24px;background:transparent;color:#705d54;padding:8px 10px;font-size:16px;line-height:1.35;white-space:nowrap;cursor:pointer}
+.case-theme-switch button[aria-pressed=true]{background:#ffffffb3;color:#493b34;box-shadow:0 1px 4px #392a2612}
+.app-case-page :is(.app-header a,.case-theme-switch button,.case-next-link):focus-visible{outline:2px solid #ac6484;outline-offset:3px}
+html[data-portfolio-theme=knit] [data-case-art=pixel],html[data-portfolio-theme=pixel] [data-case-art=knit]{display:none!important}
+html[data-portfolio-theme=pixel] .app-case-page .app-header{border:2px solid #76675f;border-radius:0;background:#eee8dded;box-shadow:3px 3px #76675f44;backdrop-filter:none;-webkit-backdrop-filter:none}
+html[data-portfolio-theme=pixel] .case-theme-switch button{border-radius:0}
+html[data-portfolio-theme=pixel] .case-theme-switch button[aria-pressed=true]{background:#df91ad;box-shadow:inset 2px 2px #fff8}
+html[data-portfolio-theme=pixel] .case-home-dino{image-rendering:pixelated}
+.case-next{max-width:1080px;padding:56px 28px 20px;margin:30px auto 0;border-top:1px solid #dbcfc4}
+.case-next-link{display:grid;grid-template-columns:minmax(0,1fr) 240px;align-items:center;gap:36px;color:inherit;text-decoration:none;border-radius:24px;padding:24px;background:#faf5ef;transition:background .18s}
+.case-next-link:hover{background:#f4e8e8}
+.case-next-kicker{display:block;margin-bottom:12px;font-size:16px;color:#8e6e7c}
+.case-next h2{margin:0 0 10px;font-size:30px;line-height:1.2;color:#493b34;letter-spacing:normal}
+.case-next p{margin:0 0 22px;font-size:18px;color:#806e63}
+.case-next-action{display:inline-flex;align-items:center;gap:10px;font-size:16px;color:#8c4c6a;text-decoration:underline;text-underline-offset:5px}
+.case-next-preview{height:150px;overflow:hidden;border-radius:18px;background:#c4ddfb;position:relative}
+.case-next-preview img{position:absolute;height:190px;width:auto;right:24px;bottom:-38px;object-fit:contain}
+html[data-portfolio-theme=pixel] .case-next-link,html[data-portfolio-theme=pixel] .case-next-preview{border-radius:0}
+html[data-portfolio-theme=pixel] .case-next-link{border:2px solid #76675f;background:#f4eee5;box-shadow:3px 3px #76675f22}
+/* Thematic scrollbars and cursors stay outside the artwork itself. */
+.app-case-page::-webkit-scrollbar,.app-case-page *::-webkit-scrollbar{width:12px;height:12px}
+.app-case-page::-webkit-scrollbar-track,.app-case-page *::-webkit-scrollbar-track{background:#f1e9e9}
+html[data-portfolio-theme=knit] .app-case-page::-webkit-scrollbar-thumb,html[data-portfolio-theme=knit] .app-case-page *::-webkit-scrollbar-thumb{background:#df91ad url("scroll-wool.webp") center/80px repeat;border:2px solid #f1e9e9;border-radius:10px}
+html[data-portfolio-theme=pixel] .app-case-page::-webkit-scrollbar-thumb,html[data-portfolio-theme=pixel] .app-case-page *::-webkit-scrollbar-thumb{background:repeating-linear-gradient(0deg,#df91ad 0 5px,#ca7696 5px 7px);border:2px solid #f1e9e9;border-radius:0;box-shadow:inset 2px 2px #f4c2d5}
+@supports not selector(::-webkit-scrollbar){.app-case-page,.app-case-page *{scrollbar-color:#df91ad #f1e9e9;scrollbar-width:thin}}
+@media(hover:hover) and (pointer:fine){html[data-portfolio-theme=knit] .app-case-page,html[data-portfolio-theme=knit] .app-case-page *{cursor:var(--case-knit-cursor),auto!important}html[data-portfolio-theme=pixel] .app-case-page,html[data-portfolio-theme=pixel] .app-case-page *{cursor:url("cursor-pink.svg?v=3") 3 2,auto!important}}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.app-header .home:hover .case-home-dino{animation:case-dino-nod .65s ease-in-out 1}}
+@keyframes case-dino-nod{0%,100%{transform:rotate(0)}30%{transform:translateY(-2px) rotate(-6deg)}65%{transform:rotate(5deg)}}
+@media(max-width:1050px){.app-case-page .app-header{grid-template-columns:1fr auto;gap:3px 16px}.app-case-page .app-header nav{grid-column:1/-1;grid-row:2;padding:0 5px}.case-theme-switch{grid-column:2;grid-row:1}.app-case-page .app-header nav a{padding:7px 0}}
+@media(max-width:600px){html{scroll-padding-top:135px}.app-case-page .app-header{top:8px;width:calc(100% - 20px);margin:8px auto;border-radius:22px;padding:6px 9px;gap:2px 6px}.case-theme-label{display:none}.case-theme-switch{padding-left:6px}.case-theme-switch button{min-width:40px;min-height:40px;justify-content:center;padding:7px}.app-case-page .case-home-dino{width:32px;height:32px}.app-case-page .app-header nav{gap:18px}.case-next{padding:36px 20px 10px;margin-top:12px}.case-next-link{grid-template-columns:1fr;gap:22px;padding:22px}.case-next h2{font-size:26px}.case-next p{font-size:16px}.case-next-preview{height:150px}}
+@media(prefers-reduced-motion:reduce){.case-next-link{transition:none}}
+
+/* Two tidy rows keep all desktop section names visible without a full-width bar. */
+.app-case-page .app-header{max-width:1060px;grid-template-columns:1fr auto;gap:3px 16px}
+.app-case-page .app-header .home{justify-self:start}
+.app-case-page .app-header nav{grid-column:1/-1;grid-row:2;justify-content:center;padding:0 5px}
+.case-theme-switch{grid-column:2;grid-row:1}
+@media(max-width:1050px){.app-case-page .app-header nav{justify-content:flex-start}}
+
+/* Shared navigation must remain visible alongside each case's own CSS. */
+.app-case-page .app-header nav{display:flex!important;position:static!important;left:auto!important;right:auto!important;top:auto!important;width:auto!important;max-width:none!important;background:transparent!important;border:0!important;transform:none!important;opacity:1!important;visibility:visible!important}
+.app-case-page .case-hidden-toggle{display:none!important}
+.app-case-page .case-project-tools{display:flex;align-items:center;justify-content:flex-end;gap:12px;max-width:1060px;margin:12px auto;padding:0 24px;font-size:14px}
+.app-case-page .case-project-tools .theme-toggle{margin:0;position:relative;flex:none}
+/* The site theme is its own floating control, separate from project navigation. */
+.app-case-page>.case-theme-switch{position:fixed;top:14px;right:20px;z-index:60;display:flex;align-items:center;gap:3px;padding:8px;border:1px solid #ffffffd9;border-radius:32px;background:rgba(255,251,247,.8);backdrop-filter:blur(20px) saturate(125%);-webkit-backdrop-filter:blur(20px) saturate(125%);box-shadow:inset 0 1px 0 #fff,0 6px 24px #59423515;grid-column:auto;grid-row:auto}
+.app-case-page>.case-theme-switch button{font-size:16px;line-height:1.35;min-height:36px}
+.app-case-page .app-header{width:calc(100% - 310px);max-width:1060px;margin:14px auto 14px 20px;grid-template-columns:1fr}
+html[data-portfolio-theme=pixel] .app-case-page>.case-theme-switch{border:2px solid #76675f;border-radius:0;background:#eee8ddf2;box-shadow:3px 3px #76675f44;backdrop-filter:none;-webkit-backdrop-filter:none}
+.app-case-page .case-next-link{border-bottom:0;text-transform:none}
+.app-case-page .case-next h2,.app-case-page .case-next p{font-family:Qanelas,Arial,sans-serif;letter-spacing:normal;text-transform:none}
+.app-case-page .case-next-preview img[src*=monstera]{mix-blend-mode:multiply}
+@media(max-width:1050px){.app-case-page .app-header{grid-template-columns:1fr}}
+@media(max-width:700px){.app-case-page .app-header{width:calc(100% - 20px);margin:8px auto;grid-template-columns:1fr}.app-case-page>.case-theme-switch{top:auto;bottom:16px;right:16px;padding:6px;border-radius:28px}.app-case-page>.case-theme-switch .case-theme-label{display:inline}.app-case-page>.case-theme-switch button{padding:7px 10px;min-width:0;min-height:36px}.app-case-page [data-portfolio-top]{bottom:88px!important}.app-case-page{padding-bottom:80px}.app-case-page .case-project-tools{padding:0 20px;margin:8px auto}}
+
+.app-case-page .app-header nav{white-space:nowrap}
+.app-case-page .app-header nav a{white-space:nowrap;flex:none;width:auto!important;display:inline-block;line-height:1.35}
+
+/* A deeper blue for the mobile-app cover, without recolouring its mockup. */
+.app-case-page .app-intro{background:#a9c9f3}
+
+.app-case-page>.case-theme-switch{display:grid;grid-template-columns:repeat(2,auto);gap:2px}
+.case-theme-title{grid-column:1/-1;text-align:center;color:#705d54;font-size:16px;line-height:1.25;margin:0 6px 2px}
