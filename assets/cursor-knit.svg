@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="44" viewBox="0 0 36 44">
+<defs>
+<linearGradient id="pink" x2="1" y2="1"><stop stop-color="#f9d3e1"/><stop offset=".5" stop-color="#df9bb9"/><stop offset="1" stop-color="#bd7699"/></linearGradient>
+<pattern id="knit" width="5" height="6" patternUnits="userSpaceOnUse"><path d="M.5 .5Q.5 3 2.5 5Q4.5 3 4.5 .5" fill="none" stroke="#9f5d80" stroke-width="1.25" stroke-linecap="round"/><path d="M.6 .4Q1 2.6 2.4 4.2M3.3 3.5Q4 2 4.1 .7" fill="none" stroke="#ffe0eb" stroke-width=".8" stroke-linecap="round"/></pattern>
+<path id="arrow" d="M3 3L3.8 30L10.8 24.7L19 40L24.5 37L16.3 22L26 21Z"/>
+</defs>
+<use href="#arrow" transform="translate(.7 1)" fill="#694257" opacity=".24" stroke="#694257" stroke-width="2.5" stroke-linejoin="round"/>
+<use href="#arrow" fill="url(#pink)" stroke="#f9dae5" stroke-width="3" stroke-linejoin="round"/>
+<use href="#arrow" fill="url(#knit)" stroke="#a66988" stroke-width=".7" stroke-linejoin="round"/>
+<use href="#arrow" fill="none" stroke="#fff0f5" stroke-width=".8" stroke-dasharray=".5 2" stroke-linecap="round"/>
+</svg>
