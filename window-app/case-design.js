@@ -2,7 +2,6 @@
   const tabs = [...document.querySelectorAll('[data-scenario]')];
   const panels = [...document.querySelectorAll('.scenario-panel')];
   const scenarioSelect = document.querySelector('#scenario-select');
-  const modes = [...document.querySelectorAll('[data-mode]')];
   const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   function chooseScenario(index, focus = false) {
@@ -28,20 +27,6 @@
     });
   });
   scenarioSelect.addEventListener('change', () => chooseScenario(Number(scenarioSelect.value)));
-  modes.forEach(button => button.addEventListener('click', () => {
-    const wire = button.dataset.mode === 'wire';
-    modes.forEach(mode => mode.setAttribute('aria-pressed', String(mode === button)));
-    panels.forEach(panel => panel.querySelectorAll('.screen-card').forEach(card => {
-      const image = card.querySelector('img');
-      const src = wire ? card.dataset.wire : card.dataset.src;
-      const title = wire ? card.dataset.wiretitle : card.dataset.title;
-      card.dataset.view = wire ? 'wire' : 'final';
-      image.src = src;
-      image.alt = (wire ? 'Прототип: ' : 'Итоговый интерфейс: ') + title;
-      card.querySelector('.phone-screen').style.setProperty('--screen', `url('${src}')`);
-      card.querySelector('h4').textContent = title;
-    }));
-  }));
 
   function updateGallery(panel) {
     if (panel.hidden) return;
